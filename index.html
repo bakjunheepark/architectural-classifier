@@ -51,6 +51,19 @@ symbol *{vector-effect:non-scaling-stroke}
 .top nav a{font:500 12.5px/1 var(--text); letter-spacing:.2em; text-transform:uppercase; text-decoration:none; padding:8px 0 7px; border-bottom:1.5px solid transparent}
 .top nav a:hover{border-bottom-color:var(--line)}
 .top nav a[aria-current="page"]{border-bottom-color:var(--ink)}
+.menu-btn{display:none}
+@media (max-width:640px){
+  .top{position:relative; flex-wrap:nowrap}
+  .menu-btn{display:grid; place-items:center; flex:none; width:40px; height:40px; margin-right:-8px; padding:0; border:0; border-radius:50%; background:none; color:var(--ink); cursor:pointer}
+  .menu-btn:hover,.top.menu-open .menu-btn{background:rgba(69,43,48,.1)}
+  .menu-btn svg{width:22px; height:22px; fill:currentColor}
+  .top nav{display:none; position:absolute; top:calc(100% - 4px); right:var(--side); z-index:26; flex-direction:column; gap:0; min-width:210px; padding:4px 0; background:var(--paper); border:1.5px solid var(--ink); border-radius:12px; box-shadow:0 14px 24px -14px rgba(69,43,48,.7)}
+  .top.menu-open nav{display:flex}
+  .top nav a{padding:15px 18px 14px; border-bottom:1px solid var(--faint)}
+  .top nav a:last-child{border-bottom:0}
+  .top nav a:hover{border-bottom-color:var(--faint); background:rgba(69,43,48,.07)}
+  .top nav a[aria-current="page"]{border-bottom-color:var(--faint); color:var(--wine); font-weight:600}
+}
 
 /* ── Landing: title ── */
 .hero{position:relative; text-align:center; padding:clamp(14px,3.2vh,40px) var(--side) 0}
@@ -626,12 +639,25 @@ footer{margin-top:54px}
   <a class="mark" href="#home" aria-label="Architectural Classifier, home">
     <svg class="orn" aria-hidden="true"><use href="#sun-s"/></svg>Architectural Classifier
   </a>
-  <nav aria-label="Pages">
+  <button type="button" class="menu-btn" id="menu-btn" aria-label="Pages" aria-expanded="false" aria-controls="pages-nav"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="1.9"/><circle cx="12" cy="12" r="1.9"/><circle cx="12" cy="19" r="1.9"/></svg></button>
+  <nav aria-label="Pages" id="pages-nav">
     <a href="#process">Process</a>
     <a href="#outcomes">Outcomes</a>
     <a href="#conclusions">Conclusions</a>
   </nav>
 </header>
+
+<script>
+(function(){
+  var top=document.querySelector('header.top'), b=document.getElementById('menu-btn');
+  function set(o){top.classList.toggle('menu-open',o); b.setAttribute('aria-expanded',o?'true':'false')}
+  b.addEventListener('click',function(e){e.stopPropagation(); set(!top.classList.contains('menu-open'))});
+  top.querySelector('nav').addEventListener('click',function(e){if(e.target.closest('a')) set(false)});
+  document.addEventListener('click',function(e){if(!top.contains(e.target)) set(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&top.classList.contains('menu-open')){set(false); b.focus()}});
+  window.addEventListener('hashchange',function(){set(false)});
+})();
+</script>
 
 <main id="main">
 
@@ -726,37 +752,9 @@ footer{margin-top:54px}
     <p class="ask">So what does a model learn: a way of building, a place, or just one famous monument?</p>
   </section>
 
-  <section class="slide green">
-    <header class="shead">
-      <p class="kick"><b>II</b>What I hoped to learn</p>
-      <h2>Three questions</h2>
-    </header>
-    <div class="qrow">
-      <button type="button" class="qcard" aria-pressed="false">
-        <span class="qin">
-          <span class="qface qfront"><span class="qnum">I</span><span class="qart"><span class="fan"><span class="mini"><img src="cards/hausa.webp" alt=""></span><span class="mini"><img src="cards/baroque.webp" alt=""></span><span class="mini"><img src="cards/qing.webp" alt=""></span></span></span><span class="qq">Can it learn all 45 styles?</span><span class="qsub"></span><span class="turn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3"/><path d="M19.8 3.6v3.6h-3.6"/></svg>Turn for my guess</span></span>
-          <span class="qface qback" aria-hidden="true"><span class="qlabel">My guess in November</span><span class="qq">The larger model will do better.</span><span class="turn">Turn back</span></span>
-        </span>
-      </button>
-      <button type="button" class="qcard" aria-pressed="false">
-        <span class="qin">
-          <span class="qface qfront"><span class="qnum">II</span><span class="qart"><span class="mini"><img src="cards/american_foursquare.webp" alt=""></span><em>&asymp;</em><span class="mini"><img src="cards/american_craftsman.webp" alt=""></span></span><span class="qq">When it is wrong, are its mistakes near misses?</span><span class="qsub">The kind a person might make.</span><span class="turn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3"/><path d="M19.8 3.6v3.6h-3.6"/></svg>Turn for my guess</span></span>
-          <span class="qface qback" aria-hidden="true"><span class="qlabel">My guess in November</span><span class="qq">Its mistakes will mirror human ones.</span><span class="turn">Turn back</span></span>
-        </span>
-      </button>
-      <button type="button" class="qcard" aria-pressed="false">
-        <span class="qin">
-          <span class="qface qfront"><span class="qnum">III</span><span class="qart"><span class="mini"><img src="cards/gothic.webp" alt=""></span><em>+</em><span class="mini"><img src="cards/moorish.webp" alt=""></span></span><span class="qq">Can it see a mix of styles in one building?</span><span class="qsub">That is how a lot of real architecture works.</span><span class="turn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3"/><path d="M19.8 3.6v3.6h-3.6"/></svg>Turn for my guess</span></span>
-          <span class="qface qback" aria-hidden="true"><span class="qlabel">My guess in November</span><span class="qq">It will find one style of a mixed building, seldom all.</span><span class="turn">Turn back</span></span>
-        </span>
-      </button>
-    </div>
-    <p class="say">In November I wrote down one guess: its mistakes will look human. Each card has that guess on its back. <a href="#conclusions">Conclusions</a> checks all three.</p>
-  </section>
-
   <section class="slide">
     <header class="shead">
-      <p class="kick"><b>III</b>Research and subject</p>
+      <p class="kick"><b>II</b>Research and subject</p>
       <h2>The usual 25 styles, and 20 more</h2>
       <p class="say">Most research on this task uses the 25-style dataset of Xu and colleagues (2014). Its styles are nearly all European and American, and I did not want the project to treat that as all of architecture. So I added 20, mostly from outside Europe and the United States, from Seolin Jung's International Architectural Styles collection.</p>
     </header>
@@ -775,7 +773,7 @@ footer{margin-top:54px}
 
   <section class="slide">
     <header class="shead">
-      <p class="kick"><b>IV</b>Research and subject</p>
+      <p class="kick"><b>III</b>Research and subject</p>
       <h2>Three networks, from standard to self-taught</h2>
       <p class="say">All three met exactly the same photographs of mine. What differs is what each had learned before.</p>
     </header>
@@ -813,7 +811,7 @@ footer{margin-top:54px}
 
   <section class="slide">
     <header class="shead">
-      <p class="kick"><b>V</b>The data</p>
+      <p class="kick"><b>IV</b>The data</p>
       <h2>8,839 photographs kept, of 15,095 examined</h2>
       <p class="say">Every photograph is a Wikimedia Commons file with an open licence and a named photographer. What I could not credit, I left out rather than guess.</p>
     </header>
@@ -848,7 +846,7 @@ footer{margin-top:54px}
 
   <section class="slide green">
     <header class="shead">
-      <p class="kick"><b>VI</b>The data</p>
+      <p class="kick"><b>V</b>The data</p>
       <h2>One building, one side</h2>
       <p class="say">If the same cathedral appears in training and in the test, a model can simply remember the cathedral. So I grouped the photos by building and dealt out whole groups.</p>
     </header>
@@ -869,7 +867,7 @@ footer{margin-top:54px}
 
   <section class="slide">
     <header class="shead">
-      <p class="kick"><b>VII</b>The data</p>
+      <p class="kick"><b>VI</b>The data</p>
       <h2>A separate test for mixtures, every label quoted</h2>
       <p class="say">79 buildings that published sources describe as combining two or three styles, two photos each. None of them, and no look-alike picture, is in training.</p>
     </header>
@@ -896,7 +894,7 @@ footer{margin-top:54px}
 
   <section class="slide">
     <header class="shead">
-      <p class="kick"><b>VIII</b>Training</p>
+      <p class="kick"><b>VII</b>Training</p>
       <h2>Show, guess, check, adjust</h2>
       <p class="say">That is fine-tuning. The model already knows a lot about images; each photo of mine nudges it a little toward the right style.</p>
     </header>
@@ -913,7 +911,7 @@ footer{margin-top:54px}
 
   <section class="slide">
     <header class="shead">
-      <p class="kick"><b>IX</b>Training</p>
+      <p class="kick"><b>VIII</b>Training</p>
       <h2>Twelve rounds on a rented GPU</h2>
       <p class="say">After each round the model sat the practice exam, and I kept its best round. To keep what it already knew, only its new last layer trains at first; the lower layers are opened up gently afterwards.</p>
     </header>
@@ -933,7 +931,7 @@ footer{margin-top:54px}
 
   <section class="slide">
     <header class="shead">
-      <p class="kick"><b>X</b>Main challenges</p>
+      <p class="kick"><b>IX</b>Main challenges</p>
       <h2>What was hard</h2>
     </header>
     <ul class="figs c5 spot">
@@ -1189,30 +1187,6 @@ footer{margin-top:54px}
     </div>
   </section>
 
-  <section class="slide">
-    <header class="shead">
-      <p class="kick"><b>XI</b>Discoveries</p>
-      <h2>Three more things the results taught me</h2>
-    </header>
-    <div class="trio finds">
-      <article>
-        <h3>The self-taught model won</h3>
-        <div class="show"><i style="--s:14.5px"></i><i class="w" style="--s:152px"></i><span><b>142 million</b>unlabelled photos, against 1.3 million labelled ones</span></div>
-        <p>I expected the larger model to do better. It did, with a twist: the real winner was the one that learned from photos without any labels.</p>
-      </article>
-      <article>
-        <h3>It is right more often than it thinks</h3>
-        <div class="show"><div class="chart" id="calib"></div></div>
-        <p>Right 86.6% of the time, with an average confidence of <span id="calib-mean"></span>. That is why a card can show a modest possibility for a style the model usually gets right, and why the hit rate is printed next to it.</p>
-      </article>
-      <article>
-        <h3>What fits in a browser</h3>
-        <div class="show"><i class="w" style="--s:152px"></i><i style="--s:21px"></i><span><b><span data-c="mb"></span> MB</b>against 1.2 GB for the full model</span></div>
-        <p>The compact model on the front page gets <span data-c="top1"></span> of first guesses right, and <span data-c="top3"></span> within three, on the 869 practice photos. It is the smallest member of the DINOv2 family with one trained layer on top.</p>
-      </article>
-    </div>
-  </section>
-
   <nav class="onward" aria-label="Next page"><a href="#process"><small>Back</small>&larr; Process</a><a href="#conclusions" style="text-align:right"><small>Next</small>Conclusions &rarr;</a></nav>
 </article>
 
@@ -1229,9 +1203,37 @@ footer{margin-top:54px}
     <p class="lede">My guess held up. What changed my mind was something else: how easily a test can be answered from memory instead of sight.</p>
   </header>
 
+  <section class="slide">
+    <header class="shead">
+      <p class="kick"><b>I</b>What I hoped to learn</p>
+      <h2>Three questions</h2>
+    </header>
+    <div class="qrow">
+      <button type="button" class="qcard" aria-pressed="false">
+        <span class="qin">
+          <span class="qface qfront"><span class="qnum">I</span><span class="qart"><span class="fan"><span class="mini"><img src="cards/hausa.webp" alt=""></span><span class="mini"><img src="cards/baroque.webp" alt=""></span><span class="mini"><img src="cards/qing.webp" alt=""></span></span></span><span class="qq">Can it learn all 45 styles?</span><span class="qsub"></span><span class="turn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3"/><path d="M19.8 3.6v3.6h-3.6"/></svg>Turn for my guess</span></span>
+          <span class="qface qback" aria-hidden="true"><span class="qlabel">My guess in November</span><span class="qq">The larger model will do better.</span><span class="turn">Turn back</span></span>
+        </span>
+      </button>
+      <button type="button" class="qcard" aria-pressed="false">
+        <span class="qin">
+          <span class="qface qfront"><span class="qnum">II</span><span class="qart"><span class="mini"><img src="cards/american_foursquare.webp" alt=""></span><em>&asymp;</em><span class="mini"><img src="cards/american_craftsman.webp" alt=""></span></span><span class="qq">When it is wrong, are its mistakes near misses?</span><span class="qsub">The kind a person might make.</span><span class="turn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3"/><path d="M19.8 3.6v3.6h-3.6"/></svg>Turn for my guess</span></span>
+          <span class="qface qback" aria-hidden="true"><span class="qlabel">My guess in November</span><span class="qq">Its mistakes will mirror human ones.</span><span class="turn">Turn back</span></span>
+        </span>
+      </button>
+      <button type="button" class="qcard" aria-pressed="false">
+        <span class="qin">
+          <span class="qface qfront"><span class="qnum">III</span><span class="qart"><span class="mini"><img src="cards/gothic.webp" alt=""></span><em>+</em><span class="mini"><img src="cards/moorish.webp" alt=""></span></span><span class="qq">Can it see a mix of styles in one building?</span><span class="qsub">That is how a lot of real architecture works.</span><span class="turn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3"/><path d="M19.8 3.6v3.6h-3.6"/></svg>Turn for my guess</span></span>
+          <span class="qface qback" aria-hidden="true"><span class="qlabel">My guess in November</span><span class="qq">It will find one style of a mixed building, seldom all.</span><span class="turn">Turn back</span></span>
+        </span>
+      </button>
+    </div>
+    <p class="say">In November I wrote down one guess: its mistakes will look human. Each card has that guess on its back. The next slide checks all three.</p>
+  </section>
+
   <section class="slide green">
     <header class="shead">
-      <p class="kick"><b>I</b>Conclusions</p>
+      <p class="kick"><b>II</b>Conclusions</p>
       <h2>The November guess, checked</h2>
     </header>
     <ul class="vrow">
@@ -1244,7 +1246,7 @@ footer{margin-top:54px}
 
   <section class="slide">
     <header class="shead">
-      <p class="kick"><b>II</b>Insights about AI</p>
+      <p class="kick"><b>III</b>Insights about AI</p>
       <h2>What I now think about machine learning</h2>
     </header>
     <ul class="insights spot">
@@ -1258,9 +1260,9 @@ footer{margin-top:54px}
 
   <section class="slide night">
     <header class="shead">
-      <p class="kick"><b>III</b>Insights about AI</p>
-      <h2>Has the model already seen the answer?</h2>
-      <p class="say">Why not just ask a general AI model, like ChatGPT or Claude? Because of data leakage: the answer reaching the model by a route the test does not control.</p>
+      <p class="kick"><b>IV</b>Insights about AI</p>
+      <h2>Why not just ask AI about the style?</h2>
+      <p class="say">A chatbot like ChatGPT or Claude may name the style of a famous building correctly. But it may know the answer because it once read about that building, not because it looked at the photo. That is called data leakage.</p>
     </header>
     <figure class="leak" id="leak">
       <div class="scroll">
@@ -1269,28 +1271,29 @@ footer{margin-top:54px}
             <marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M1.5 1.5 8.5 5 1.5 8.5" fill="none" stroke="#F3ECD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
             <marker id="ah-hot" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1.5 1.5 8.5 5 1.5 8.5" fill="none" stroke="#C6C89B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
           </defs>
-          <g data-part="web dino"><rect class="box" x="10" y="80" width="230" height="90" rx="10"/><text class="t" x="125" y="120" text-anchor="middle">The open web</text><text x="125" y="144" text-anchor="middle">Wikimedia Commons, Wikipedia</text></g>
-          <g data-part="web"><rect class="box" x="385" y="10" width="240" height="80" rx="10"/><text class="t" x="505" y="45" text-anchor="middle">My test</text><text x="505" y="68" text-anchor="middle">photos and their style labels</text></g>
-          <g data-part="memory dino"><rect class="box" x="385" y="160" width="240" height="80" rx="10"/><text class="t" x="505" y="195" text-anchor="middle">A model's earlier training</text><text x="505" y="218" text-anchor="middle">web photos and their captions</text></g>
-          <g data-part="memory"><rect class="box" x="770" y="80" width="220" height="90" rx="10"/><text class="t" x="880" y="120" text-anchor="middle">The model's answer</text><text x="880" y="144" text-anchor="middle">sight, or memory?</text></g>
-          <g data-part="web"><path class="edge" d="M240 108C312 108 313 50 383 50" marker-end="url(#ah)"/><text x="292" y="42" text-anchor="middle">photos and</text><text x="292" y="59" text-anchor="middle">quoted labels</text></g>
-          <g data-part="web dino"><path class="edge" d="M240 142C312 142 313 200 383 200" marker-end="url(#ah)"/><text x="296" y="210" text-anchor="middle">the same files</text><text x="296" y="227" text-anchor="middle">and sentences</text></g>
-          <g data-part="sight"><path class="edge" d="M625 50C698 50 697 108 768 108" marker-end="url(#ah)"/><text x="712" y="56" text-anchor="middle">what it sees</text></g>
-          <g data-part="memory"><path class="edge hot" d="M625 200C698 200 697 142 768 142" marker-end="url(#ah-hot)"/><text class="hot" x="716" y="212" text-anchor="middle">what it remembers</text></g>
+          <g data-part="web dino"><rect class="box" x="10" y="80" width="230" height="90" rx="10"/><text class="t" x="125" y="120" text-anchor="middle">The internet</text><text x="125" y="144" text-anchor="middle">Wikipedia, Wikimedia Commons</text></g>
+          <g data-part="web"><rect class="box" x="385" y="10" width="240" height="80" rx="10"/><text class="t" x="505" y="45" text-anchor="middle">My test</text><text x="505" y="68" text-anchor="middle">a photo + “this is Gothic”</text></g>
+          <g data-part="memory dino"><rect class="box" x="385" y="160" width="240" height="80" rx="10"/><text class="t" x="505" y="195" text-anchor="middle">What the AI read before</text><text x="505" y="218" text-anchor="middle">the same photo + its caption</text></g>
+          <g data-part="memory"><rect class="box" x="770" y="80" width="220" height="90" rx="10"/><text class="t" x="880" y="120" text-anchor="middle">The AI's answer</text><text x="880" y="144" text-anchor="middle">did it look, or remember?</text></g>
+          <g data-part="web"><path class="edge" d="M240 108C312 108 313 50 383 50" marker-end="url(#ah)"/><text x="292" y="42" text-anchor="middle">photos and</text><text x="292" y="59" text-anchor="middle">their labels</text></g>
+          <g data-part="web dino"><path class="edge" d="M240 142C312 142 313 200 383 200" marker-end="url(#ah)"/><text x="296" y="210" text-anchor="middle">the same photos</text><text x="296" y="227" text-anchor="middle">and sentences</text></g>
+          <g data-part="sight"><path class="edge" d="M625 50C698 50 697 108 768 108" marker-end="url(#ah)"/><text x="712" y="56" text-anchor="middle">looks at it</text></g>
+          <g data-part="memory"><path class="edge hot" d="M625 200C698 200 697 142 768 142" marker-end="url(#ah-hot)"/><text class="hot" x="716" y="212" text-anchor="middle">remembers it</text></g>
         </svg>
       </div>
     </figure>
     <ol class="leaks spot" id="leaks">
-      <li data-hl="web"><h3>The photos are on the open web</h3><p>Every one of my photos is a Wikimedia Commons file. That is what makes their licences clean, and it is also exactly where these models get their training data.</p></li>
-      <li data-hl="web"><h3>So are the labels</h3><p>100 of the 159 style labels on my mixed-style buildings rest partly on a Wikipedia sentence. A model that recognises the building can recall that sentence without looking at the style at all.</p></li>
-      <li data-hl="memory"><h3>No split can hold a building out</h3><p>I keep each building on one side of my split. A model trained on the web has seen every famous building already.</p></li>
-      <li data-hl="dino"><h3>It reaches my own winner too</h3><p>DINOv2 was pretrained on a set that includes 1,580,470 photos from Google Landmarks, which come from Wikimedia Commons, plus 8.3 million look-alikes. It never saw labels, so it cannot have learned style names. But it may have seen some of my test photos, and that could be part of its lead.</p></li>
+      <li data-hl="web"><h3>My photos come from the internet</h3><p>Every photo is a Wikimedia Commons file. That keeps the licences clean, but it is also where AI models collect their training data.</p></li>
+      <li data-hl="web"><h3>So do the answers</h3><p>100 of the 159 style labels on my mixed-style buildings come partly from a Wikipedia sentence. An AI that recognises the building can just recall that sentence.</p></li>
+      <li data-hl="memory"><h3>It has already seen the famous buildings</h3><p>I keep each building out of my own training. But an AI trained on the web has seen every famous building already.</p></li>
+      <li data-hl="dino"><h3>Even my own model may have peeked</h3><p>DINOv2 was pretrained on a set that includes 1,580,470 photos from Google Landmarks, which come from Wikimedia Commons, plus 8.3 million look-alikes. It never saw labels, so it cannot have learned style names. But it may have seen some of my test photos, and that could be part of its lead.</p></li>
     </ol>
+    <p class="say">So a high score from a chatbot would not prove it can see style. That is why I built that test but chose not to run it.</p>
   </section>
 
   <section class="slide">
     <header class="shead">
-      <p class="kick"><b>IV</b>With more time</p>
+      <p class="kick"><b>V</b>With more time</p>
       <h2>What comes next</h2>
     </header>
     <ol class="road spot">
@@ -1305,7 +1308,7 @@ footer{margin-top:54px}
 
   <section class="slide">
     <header class="shead">
-      <p class="kick"><b>V</b>Ethics</p>
+      <p class="kick"><b>VI</b>Ethics</p>
       <h2>What I watched for</h2>
     </header>
     <ul class="figs c3 spot">
@@ -2193,6 +2196,7 @@ document.querySelectorAll('.qcard').forEach((card) => card.addEventListener('cli
 
 /* Outcomes: how sure the model says it is, against how often it is right */
 (() => {
+  if (!$('#calib')) return;
   const W = 320, H = 232, left = 42, right = 306, top = 10, bottom = 188;
   const x = (v) => left + v * (right - left), y = (v) => top + (1 - v) * (bottom - top);
   let svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="At every level of confidence the model is right more often than it says: every point lies above the line where the two would be equal.">`;
