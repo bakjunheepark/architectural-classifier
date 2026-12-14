@@ -1,0 +1,1892 @@
+{
+ "run": "dinov2_vitl_finetune.canon25",
+ "split": "test",
+ "data": "8bcd626d841c",
+ "styles": {
+  "images": 894,
+  "top1": 0.8512,
+  "top3": 0.9676,
+  "mean_recall_over_styles": 0.7948,
+  "mean_f1_over_styles": 0.7994,
+  "top1_per_building": 0.8601,
+  "buildings": 514,
+  "top1_by_cohort": {
+   "canon25": 0.8512
+  },
+  "top1_on_confirmed_labels": 0.8781,
+  "images_with_confirmed_labels": 402,
+  "top1_by_label_evidence": {
+   "folder only": {
+    "images": 471,
+    "top1": 0.828
+   },
+   "sourced": {
+    "images": 255,
+    "top1": 0.8667
+   },
+   "wikidata": {
+    "images": 168,
+    "top1": 0.8929
+   }
+  },
+  "calibration": {
+   "expected_calibration_error": 0.1045,
+   "mean_confidence": 0.7468,
+   "bins": [
+    {
+     "from": 0.1,
+     "images": 16,
+     "confidence": 0.1613,
+     "accuracy": 0.4375
+    },
+    {
+     "from": 0.2,
+     "images": 33,
+     "confidence": 0.2552,
+     "accuracy": 0.3636
+    },
+    {
+     "from": 0.3,
+     "images": 48,
+     "confidence": 0.3541,
+     "accuracy": 0.5833
+    },
+    {
+     "from": 0.4,
+     "images": 49,
+     "confidence": 0.4461,
+     "accuracy": 0.5102
+    },
+    {
+     "from": 0.5,
+     "images": 52,
+     "confidence": 0.5581,
+     "accuracy": 0.6731
+    },
+    {
+     "from": 0.6,
+     "images": 56,
+     "confidence": 0.6551,
+     "accuracy": 0.7857
+    },
+    {
+     "from": 0.7,
+     "images": 106,
+     "confidence": 0.7579,
+     "accuracy": 0.8868
+    },
+    {
+     "from": 0.8,
+     "images": 337,
+     "confidence": 0.8588,
+     "accuracy": 0.9496
+    },
+    {
+     "from": 0.9,
+     "images": 197,
+     "confidence": 0.9254,
+     "accuracy": 0.9949
+    }
+   ]
+  },
+  "by_style": {
+   "achaemenid": {
+    "images": 15,
+    "buildings": 1,
+    "recall": 0.1333,
+    "precision": 1.0,
+    "f1": 0.2353,
+    "most_confused_with": "ancient_egyptian"
+   },
+   "american_craftsman": {
+    "images": 37,
+    "buildings": 33,
+    "recall": 0.8919,
+    "precision": 0.75,
+    "f1": 0.8148,
+    "most_confused_with": "american_foursquare"
+   },
+   "american_foursquare": {
+    "images": 15,
+    "buildings": 12,
+    "recall": 0.2667,
+    "precision": 0.5714,
+    "f1": 0.3636,
+    "most_confused_with": "american_craftsman"
+   },
+   "ancient_egyptian": {
+    "images": 61,
+    "buildings": 1,
+    "recall": 1.0,
+    "precision": 0.8243,
+    "f1": 0.9037,
+    "most_confused_with": ""
+   },
+   "art_deco": {
+    "images": 69,
+    "buildings": 43,
+    "recall": 0.6957,
+    "precision": 0.9231,
+    "f1": 0.7934,
+    "most_confused_with": "art_nouveau"
+   },
+   "art_nouveau": {
+    "images": 86,
+    "buildings": 38,
+    "recall": 0.9535,
+    "precision": 0.8632,
+    "f1": 0.9061,
+    "most_confused_with": "novelty"
+   },
+   "baroque": {
+    "images": 41,
+    "buildings": 14,
+    "recall": 0.9268,
+    "precision": 0.8444,
+    "f1": 0.8837,
+    "most_confused_with": "russian_revival"
+   },
+   "bauhaus": {
+    "images": 13,
+    "buildings": 9,
+    "recall": 0.5385,
+    "precision": 0.5,
+    "f1": 0.5185,
+    "most_confused_with": "deconstructivism"
+   },
+   "beaux_arts": {
+    "images": 36,
+    "buildings": 20,
+    "recall": 0.7222,
+    "precision": 0.619,
+    "f1": 0.6667,
+    "most_confused_with": "baroque"
+   },
+   "byzantine": {
+    "images": 16,
+    "buildings": 7,
+    "recall": 0.9375,
+    "precision": 0.9375,
+    "f1": 0.9375,
+    "most_confused_with": "russian_revival"
+   },
+   "chicago_school": {
+    "images": 27,
+    "buildings": 16,
+    "recall": 0.9259,
+    "precision": 0.8929,
+    "f1": 0.9091,
+    "most_confused_with": "art_deco"
+   },
+   "colonial": {
+    "images": 31,
+    "buildings": 14,
+    "recall": 0.871,
+    "precision": 0.9643,
+    "f1": 0.9153,
+    "most_confused_with": "baroque"
+   },
+   "deconstructivism": {
+    "images": 35,
+    "buildings": 11,
+    "recall": 0.8857,
+    "precision": 0.9118,
+    "f1": 0.8986,
+    "most_confused_with": "postmodern"
+   },
+   "edwardian": {
+    "images": 17,
+    "buildings": 9,
+    "recall": 0.4706,
+    "precision": 0.8889,
+    "f1": 0.6154,
+    "most_confused_with": "beaux_arts"
+   },
+   "georgian": {
+    "images": 12,
+    "buildings": 8,
+    "recall": 0.6667,
+    "precision": 0.8889,
+    "f1": 0.7619,
+    "most_confused_with": "greek_revival"
+   },
+   "gothic": {
+    "images": 33,
+    "buildings": 31,
+    "recall": 0.9697,
+    "precision": 0.9143,
+    "f1": 0.9412,
+    "most_confused_with": "colonial"
+   },
+   "greek_revival": {
+    "images": 62,
+    "buildings": 46,
+    "recall": 0.9032,
+    "precision": 0.8235,
+    "f1": 0.8615,
+    "most_confused_with": "queen_anne"
+   },
+   "international_style": {
+    "images": 37,
+    "buildings": 23,
+    "recall": 0.8108,
+    "precision": 0.8571,
+    "f1": 0.8333,
+    "most_confused_with": "bauhaus"
+   },
+   "novelty": {
+    "images": 38,
+    "buildings": 31,
+    "recall": 0.9474,
+    "precision": 0.9,
+    "f1": 0.9231,
+    "most_confused_with": "art_nouveau"
+   },
+   "palladian": {
+    "images": 20,
+    "buildings": 10,
+    "recall": 0.75,
+    "precision": 0.7143,
+    "f1": 0.7317,
+    "most_confused_with": "greek_revival"
+   },
+   "postmodern": {
+    "images": 28,
+    "buildings": 17,
+    "recall": 0.9286,
+    "precision": 0.8667,
+    "f1": 0.8966,
+    "most_confused_with": "international_style"
+   },
+   "queen_anne": {
+    "images": 83,
+    "buildings": 68,
+    "recall": 0.9036,
+    "precision": 0.9036,
+    "f1": 0.9036,
+    "most_confused_with": "american_craftsman"
+   },
+   "romanesque": {
+    "images": 21,
+    "buildings": 13,
+    "recall": 0.9048,
+    "precision": 1.0,
+    "f1": 0.95,
+    "most_confused_with": "byzantine"
+   },
+   "russian_revival": {
+    "images": 31,
+    "buildings": 15,
+    "recall": 1.0,
+    "precision": 0.8857,
+    "f1": 0.9394,
+    "most_confused_with": ""
+   },
+   "tudor_revival": {
+    "images": 30,
+    "buildings": 24,
+    "recall": 0.8667,
+    "precision": 0.8966,
+    "f1": 0.8814,
+    "most_confused_with": "queen_anne"
+   }
+  },
+  "largest_confusions": [
+   {
+    "true": "achaemenid",
+    "predicted": "ancient_egyptian",
+    "images": 13,
+    "share_of_true": 0.867
+   },
+   {
+    "true": "art_deco",
+    "predicted": "art_nouveau",
+    "images": 11,
+    "share_of_true": 0.159
+   },
+   {
+    "true": "edwardian",
+    "predicted": "beaux_arts",
+    "images": 9,
+    "share_of_true": 0.529
+   },
+   {
+    "true": "american_foursquare",
+    "predicted": "american_craftsman",
+    "images": 7,
+    "share_of_true": 0.467
+   },
+   {
+    "true": "beaux_arts",
+    "predicted": "baroque",
+    "images": 5,
+    "share_of_true": 0.139
+   },
+   {
+    "true": "international_style",
+    "predicted": "bauhaus",
+    "images": 5,
+    "share_of_true": 0.135
+   },
+   {
+    "true": "art_deco",
+    "predicted": "beaux_arts",
+    "images": 4,
+    "share_of_true": 0.058
+   },
+   {
+    "true": "palladian",
+    "predicted": "greek_revival",
+    "images": 4,
+    "share_of_true": 0.2
+   },
+   {
+    "true": "queen_anne",
+    "predicted": "american_craftsman",
+    "images": 4,
+    "share_of_true": 0.048
+   },
+   {
+    "true": "baroque",
+    "predicted": "russian_revival",
+    "images": 3,
+    "share_of_true": 0.073
+   },
+   {
+    "true": "bauhaus",
+    "predicted": "deconstructivism",
+    "images": 3,
+    "share_of_true": 0.231
+   },
+   {
+    "true": "greek_revival",
+    "predicted": "queen_anne",
+    "images": 3,
+    "share_of_true": 0.048
+   },
+   {
+    "true": "queen_anne",
+    "predicted": "greek_revival",
+    "images": 3,
+    "share_of_true": 0.036
+   },
+   {
+    "true": "american_craftsman",
+    "predicted": "american_foursquare",
+    "images": 2,
+    "share_of_true": 0.054
+   },
+   {
+    "true": "american_foursquare",
+    "predicted": "greek_revival",
+    "images": 2,
+    "share_of_true": 0.133
+   },
+   {
+    "true": "american_foursquare",
+    "predicted": "queen_anne",
+    "images": 2,
+    "share_of_true": 0.133
+   },
+   {
+    "true": "art_deco",
+    "predicted": "bauhaus",
+    "images": 2,
+    "share_of_true": 0.029
+   },
+   {
+    "true": "art_nouveau",
+    "predicted": "novelty",
+    "images": 2,
+    "share_of_true": 0.023
+   },
+   {
+    "true": "beaux_arts",
+    "predicted": "international_style",
+    "images": 2,
+    "share_of_true": 0.056
+   },
+   {
+    "true": "colonial",
+    "predicted": "baroque",
+    "images": 2,
+    "share_of_true": 0.065
+   }
+  ],
+  "top1_by_colour": {
+   "black_and_white": {
+    "images": 30,
+    "top1": 0.9
+   },
+   "colour": {
+    "images": 864,
+    "top1": 0.8495
+   }
+  },
+  "intervals": {
+   "top1": [
+    0.8031,
+    0.895
+   ],
+   "top3": [
+    0.9476,
+    0.984
+   ],
+   "mean_recall_over_styles": [
+    0.7603,
+    0.8314
+   ]
+  }
+ },
+ "hybrids": {
+  "all": {
+   "buildings": 29,
+   "all_found": 0.2069,
+   "any_found": 1.0,
+   "share_found": 0.5977,
+   "probability_on_true_styles": 0.2315,
+   "rank_score": 0.7244,
+   "jaccard": 0.4667,
+   "intervals": {
+    "all_found": [
+     0.069,
+     0.3793
+    ],
+    "any_found": [
+     1.0,
+     1.0
+    ],
+    "share_found": [
+     0.5287,
+     0.6724
+    ],
+    "probability_on_true_styles": [
+     0.1866,
+     0.2775
+    ],
+    "rank_score": [
+     0.6493,
+     0.7943
+    ],
+    "jaccard": [
+     0.3747,
+     0.5724
+    ]
+   }
+  },
+  "styles_all_trained": {
+   "buildings": 29,
+   "all_found": 0.2069,
+   "any_found": 1.0,
+   "share_found": 0.5977,
+   "probability_on_true_styles": 0.2315,
+   "rank_score": 0.7244,
+   "jaccard": 0.4667
+  },
+  "by_number_of_styles": {
+   "2": {
+    "buildings": 28,
+    "all_found": 0.2143,
+    "any_found": 1.0,
+    "share_found": 0.6071,
+    "probability_on_true_styles": 0.234,
+    "rank_score": 0.728,
+    "jaccard": 0.4762
+   },
+   "3": {
+    "buildings": 1,
+    "all_found": 0.0,
+    "any_found": 1.0,
+    "share_found": 0.3333,
+    "probability_on_true_styles": 0.1614,
+    "rank_score": 0.6227,
+    "jaccard": 0.2
+   }
+  },
+  "by_style": {
+   "american_craftsman": {
+    "buildings": 1,
+    "found": 1.0
+   },
+   "american_foursquare": {
+    "buildings": 2,
+    "found": 1.0
+   },
+   "ancient_egyptian": {
+    "buildings": 2,
+    "found": 0.0
+   },
+   "art_deco": {
+    "buildings": 7,
+    "found": 0.7143
+   },
+   "art_nouveau": {
+    "buildings": 2,
+    "found": 0.5
+   },
+   "baroque": {
+    "buildings": 3,
+    "found": 0.3333
+   },
+   "beaux_arts": {
+    "buildings": 3,
+    "found": 0.6667
+   },
+   "byzantine": {
+    "buildings": 3,
+    "found": 0.0
+   },
+   "chicago_school": {
+    "buildings": 2,
+    "found": 1.0
+   },
+   "colonial": {
+    "buildings": 3,
+    "found": 0.0
+   },
+   "deconstructivism": {
+    "buildings": 1,
+    "found": 1.0
+   },
+   "gothic": {
+    "buildings": 11,
+    "found": 0.6364
+   },
+   "greek_revival": {
+    "buildings": 2,
+    "found": 1.0
+   },
+   "international_style": {
+    "buildings": 1,
+    "found": 1.0
+   },
+   "novelty": {
+    "buildings": 2,
+    "found": 1.0
+   },
+   "palladian": {
+    "buildings": 2,
+    "found": 0.5
+   },
+   "postmodern": {
+    "buildings": 2,
+    "found": 0.5
+   },
+   "queen_anne": {
+    "buildings": 2,
+    "found": 0.5
+   },
+   "romanesque": {
+    "buildings": 7,
+    "found": 0.5714
+   },
+   "tudor_revival": {
+    "buildings": 1,
+    "found": 1.0
+   }
+  },
+  "apart": {
+   "colonial": {
+    "with": {
+     "buildings": 3,
+     "all_found": 0.0,
+     "any_found": 1.0,
+     "share_found": 0.5,
+     "probability_on_true_styles": 0.2582,
+     "rank_score": 0.7343,
+     "jaccard": 0.3333
+    },
+    "without": {
+     "buildings": 26,
+     "all_found": 0.2308,
+     "any_found": 1.0,
+     "share_found": 0.609,
+     "probability_on_true_styles": 0.2284,
+     "rank_score": 0.7233,
+     "jaccard": 0.4821
+    }
+   }
+  },
+  "buildings": [
+   {
+    "building": "Sagrada Família",
+    "styles": [
+     "gothic",
+     "art_nouveau"
+    ],
+    "guessed": [
+     "gothic",
+     "postmodern"
+    ],
+    "top5": [
+     [
+      "gothic",
+      0.3453
+     ],
+     [
+      "postmodern",
+      0.0778
+     ],
+     [
+      "novelty",
+      0.0627
+     ],
+     [
+      "deconstructivism",
+      0.0555
+     ],
+     [
+      "chicago_school",
+      0.0435
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     7
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.1901068091392517,
+    "rank_score": 0.7619047619047619,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Cathedral of Learning",
+    "styles": [
+     "gothic",
+     "art_deco"
+    ],
+    "guessed": [
+     "art_deco",
+     "postmodern"
+    ],
+    "top5": [
+     [
+      "art_deco",
+      0.3406
+     ],
+     [
+      "postmodern",
+      0.2046
+     ],
+     [
+      "gothic",
+      0.1749
+     ],
+     [
+      "beaux_arts",
+      0.0211
+     ],
+     [
+      "american_craftsman",
+      0.0194
+     ]
+    ],
+    "rank_of_true": [
+     3,
+     1
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.25771838426589966,
+    "rank_score": 0.8888888888888888,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Tribune Tower",
+    "styles": [
+     "gothic",
+     "art_deco"
+    ],
+    "guessed": [
+     "postmodern",
+     "art_deco"
+    ],
+    "top5": [
+     [
+      "postmodern",
+      0.3458
+     ],
+     [
+      "art_deco",
+      0.187
+     ],
+     [
+      "gothic",
+      0.0791
+     ],
+     [
+      "chicago_school",
+      0.0434
+     ],
+     [
+      "international_style",
+      0.0403
+     ]
+    ],
+    "rank_of_true": [
+     3,
+     2
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.13302870094776154,
+    "rank_score": 0.5555555555555555,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Sacré-Cœur Basilica",
+    "styles": [
+     "romanesque",
+     "byzantine"
+    ],
+    "guessed": [
+     "romanesque",
+     "russian_revival"
+    ],
+    "top5": [
+     [
+      "romanesque",
+      0.2812
+     ],
+     [
+      "russian_revival",
+      0.0696
+     ],
+     [
+      "gothic",
+      0.0667
+     ],
+     [
+      "georgian",
+      0.0613
+     ],
+     [
+      "palladian",
+      0.0567
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     23
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.1463223397731781,
+    "rank_score": 0.6956521739130435,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Basilica of St. Francis of Assisi",
+    "styles": [
+     "romanesque",
+     "gothic"
+    ],
+    "guessed": [
+     "gothic",
+     "romanesque"
+    ],
+    "top5": [
+     [
+      "gothic",
+      0.4209
+     ],
+     [
+      "romanesque",
+      0.3596
+     ],
+     [
+      "ancient_egyptian",
+      0.0188
+     ],
+     [
+      "queen_anne",
+      0.0175
+     ],
+     [
+      "edwardian",
+      0.0164
+     ]
+    ],
+    "rank_of_true": [
+     2,
+     1
+    ],
+    "all_styles_trained": true,
+    "all_found": true,
+    "any_found": true,
+    "share_found": 1.0,
+    "probability_on_true_styles": 0.39024925231933594,
+    "rank_score": 1.0,
+    "jaccard": 1.0
+   },
+   {
+    "building": "Los Angeles Central Library",
+    "styles": [
+     "ancient_egyptian",
+     "art_deco"
+    ],
+    "guessed": [
+     "art_deco",
+     "postmodern"
+    ],
+    "top5": [
+     [
+      "art_deco",
+      0.5203
+     ],
+     [
+      "postmodern",
+      0.0938
+     ],
+     [
+      "art_nouveau",
+      0.0527
+     ],
+     [
+      "international_style",
+      0.0318
+     ],
+     [
+      "russian_revival",
+      0.0265
+     ]
+    ],
+    "rank_of_true": [
+     7,
+     1
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.27038538455963135,
+    "rank_score": 0.7619047619047619,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "550 Madison Ave",
+    "styles": [
+     "postmodern",
+     "beaux_arts"
+    ],
+    "guessed": [
+     "international_style",
+     "postmodern"
+    ],
+    "top5": [
+     [
+      "international_style",
+      0.3368
+     ],
+     [
+      "postmodern",
+      0.1523
+     ],
+     [
+      "art_deco",
+      0.1279
+     ],
+     [
+      "bauhaus",
+      0.0577
+     ],
+     [
+      "novelty",
+      0.0344
+     ]
+    ],
+    "rank_of_true": [
+     2,
+     16
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.08283349871635437,
+    "rank_score": 0.375,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Neuschwanstein Castle",
+    "styles": [
+     "romanesque",
+     "gothic"
+    ],
+    "guessed": [
+     "romanesque",
+     "gothic"
+    ],
+    "top5": [
+     [
+      "romanesque",
+      0.1927
+     ],
+     [
+      "gothic",
+      0.1082
+     ],
+     [
+      "byzantine",
+      0.0891
+     ],
+     [
+      "art_nouveau",
+      0.0631
+     ],
+     [
+      "deconstructivism",
+      0.0476
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     2
+    ],
+    "all_styles_trained": true,
+    "all_found": true,
+    "any_found": true,
+    "share_found": 1.0,
+    "probability_on_true_styles": 0.15044403076171875,
+    "rank_score": 1.0,
+    "jaccard": 1.0
+   },
+   {
+    "building": "St. Mark's Basilica",
+    "styles": [
+     "byzantine",
+     "gothic",
+     "romanesque"
+    ],
+    "guessed": [
+     "gothic",
+     "baroque",
+     "queen_anne"
+    ],
+    "top5": [
+     [
+      "gothic",
+      0.4593
+     ],
+     [
+      "baroque",
+      0.1898
+     ],
+     [
+      "queen_anne",
+      0.0363
+     ],
+     [
+      "russian_revival",
+      0.0313
+     ],
+     [
+      "deconstructivism",
+      0.0301
+     ]
+    ],
+    "rank_of_true": [
+     10,
+     1,
+     24
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.3333333333333333,
+    "probability_on_true_styles": 0.16144834458827972,
+    "rank_score": 0.6227272727272728,
+    "jaccard": 0.2
+   },
+   {
+    "building": "Cathedral of St. John the Divine",
+    "styles": [
+     "romanesque",
+     "gothic"
+    ],
+    "guessed": [
+     "gothic",
+     "deconstructivism"
+    ],
+    "top5": [
+     [
+      "gothic",
+      0.8954
+     ],
+     [
+      "deconstructivism",
+      0.0095
+     ],
+     [
+      "art_nouveau",
+      0.0087
+     ],
+     [
+      "beaux_arts",
+      0.0067
+     ],
+     [
+      "postmodern",
+      0.0058
+     ]
+    ],
+    "rank_of_true": [
+     25,
+     1
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.44827455282211304,
+    "rank_score": 0.6933333333333334,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Flatiron Building",
+    "styles": [
+     "beaux_arts",
+     "chicago_school"
+    ],
+    "guessed": [
+     "chicago_school",
+     "beaux_arts"
+    ],
+    "top5": [
+     [
+      "chicago_school",
+      0.8763
+     ],
+     [
+      "beaux_arts",
+      0.0147
+     ],
+     [
+      "international_style",
+      0.0122
+     ],
+     [
+      "byzantine",
+      0.0078
+     ],
+     [
+      "postmodern",
+      0.0076
+     ]
+    ],
+    "rank_of_true": [
+     2,
+     1
+    ],
+    "all_styles_trained": true,
+    "all_found": true,
+    "any_found": true,
+    "share_found": 1.0,
+    "probability_on_true_styles": 0.4454849362373352,
+    "rank_score": 1.0,
+    "jaccard": 1.0
+   },
+   {
+    "building": "Carson Pirie Scott Building",
+    "styles": [
+     "chicago_school",
+     "art_nouveau"
+    ],
+    "guessed": [
+     "chicago_school",
+     "art_nouveau"
+    ],
+    "top5": [
+     [
+      "chicago_school",
+      0.4754
+     ],
+     [
+      "art_nouveau",
+      0.0653
+     ],
+     [
+      "international_style",
+      0.047
+     ],
+     [
+      "deconstructivism",
+      0.0445
+     ],
+     [
+      "art_deco",
+      0.0398
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     2
+    ],
+    "all_styles_trained": true,
+    "all_found": true,
+    "any_found": true,
+    "share_found": 1.0,
+    "probability_on_true_styles": 0.27031925320625305,
+    "rank_score": 1.0,
+    "jaccard": 1.0
+   },
+   {
+    "building": "Cathedral Basilica of St. Louis",
+    "styles": [
+     "romanesque",
+     "byzantine"
+    ],
+    "guessed": [
+     "romanesque",
+     "gothic"
+    ],
+    "top5": [
+     [
+      "romanesque",
+      0.3079
+     ],
+     [
+      "gothic",
+      0.1054
+     ],
+     [
+      "american_craftsman",
+      0.0708
+     ],
+     [
+      "beaux_arts",
+      0.06
+     ],
+     [
+      "queen_anne",
+      0.048
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     24
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.15882755815982819,
+    "rank_score": 0.6944444444444445,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "General Electric Building",
+    "styles": [
+     "gothic",
+     "art_deco"
+    ],
+    "guessed": [
+     "postmodern",
+     "gothic"
+    ],
+    "top5": [
+     [
+      "postmodern",
+      0.3737
+     ],
+     [
+      "gothic",
+      0.2599
+     ],
+     [
+      "art_deco",
+      0.0961
+     ],
+     [
+      "chicago_school",
+      0.0316
+     ],
+     [
+      "tudor_revival",
+      0.0231
+     ]
+    ],
+    "rank_of_true": [
+     2,
+     3
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.17799678444862366,
+    "rank_score": 0.5555555555555555,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Los Angeles Union Station",
+    "styles": [
+     "colonial",
+     "art_deco"
+    ],
+    "guessed": [
+     "art_deco",
+     "novelty"
+    ],
+    "top5": [
+     [
+      "art_deco",
+      0.4709
+     ],
+     [
+      "novelty",
+      0.0685
+     ],
+     [
+      "greek_revival",
+      0.0511
+     ],
+     [
+      "bauhaus",
+      0.0323
+     ],
+     [
+      "colonial",
+      0.0291
+     ]
+    ],
+    "rank_of_true": [
+     5,
+     1
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.24996261298656464,
+    "rank_score": 0.7999999999999999,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Boston Avenue Methodist Church",
+    "styles": [
+     "gothic",
+     "art_deco"
+    ],
+    "guessed": [
+     "art_deco",
+     "postmodern"
+    ],
+    "top5": [
+     [
+      "art_deco",
+      0.7942
+     ],
+     [
+      "postmodern",
+      0.0357
+     ],
+     [
+      "gothic",
+      0.0326
+     ],
+     [
+      "american_craftsman",
+      0.0102
+     ],
+     [
+      "american_foursquare",
+      0.0095
+     ]
+    ],
+    "rank_of_true": [
+     3,
+     1
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.41342708468437195,
+    "rank_score": 0.8888888888888888,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Palais Garnier",
+    "styles": [
+     "beaux_arts",
+     "baroque"
+    ],
+    "guessed": [
+     "beaux_arts",
+     "art_nouveau"
+    ],
+    "top5": [
+     [
+      "beaux_arts",
+      0.3683
+     ],
+     [
+      "art_nouveau",
+      0.0985
+     ],
+     [
+      "bauhaus",
+      0.0608
+     ],
+     [
+      "gothic",
+      0.0498
+     ],
+     [
+      "achaemenid",
+      0.0311
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     8
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.19840046763420105,
+    "rank_score": 0.75,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Castle Howard",
+    "styles": [
+     "baroque",
+     "palladian"
+    ],
+    "guessed": [
+     "georgian",
+     "baroque"
+    ],
+    "top5": [
+     [
+      "georgian",
+      0.7836
+     ],
+     [
+      "baroque",
+      0.061
+     ],
+     [
+      "edwardian",
+      0.0237
+     ],
+     [
+      "palladian",
+      0.0148
+     ],
+     [
+      "art_deco",
+      0.0144
+     ]
+    ],
+    "rank_of_true": [
+     2,
+     4
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.03790177032351494,
+    "rank_score": 0.5,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Castle Ward",
+    "styles": [
+     "palladian",
+     "gothic"
+    ],
+    "guessed": [
+     "georgian",
+     "palladian"
+    ],
+    "top5": [
+     [
+      "georgian",
+      0.8958
+     ],
+     [
+      "palladian",
+      0.0125
+     ],
+     [
+      "bauhaus",
+      0.0103
+     ],
+     [
+      "gothic",
+      0.0077
+     ],
+     [
+      "achaemenid",
+      0.0071
+     ]
+    ],
+    "rank_of_true": [
+     2,
+     4
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.010062959045171738,
+    "rank_score": 0.5,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "St Vincent Street Church, Glasgow",
+    "styles": [
+     "greek_revival",
+     "ancient_egyptian"
+    ],
+    "guessed": [
+     "edwardian",
+     "greek_revival"
+    ],
+    "top5": [
+     [
+      "edwardian",
+      0.1659
+     ],
+     [
+      "greek_revival",
+      0.157
+     ],
+     [
+      "georgian",
+      0.1025
+     ],
+     [
+      "art_deco",
+      0.0899
+     ],
+     [
+      "postmodern",
+      0.0477
+     ]
+    ],
+    "rank_of_true": [
+     2,
+     11
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.09471693634986877,
+    "rank_score": 0.393939393939394,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Grafton Congregational Church",
+    "styles": [
+     "greek_revival",
+     "gothic"
+    ],
+    "guessed": [
+     "greek_revival",
+     "gothic"
+    ],
+    "top5": [
+     [
+      "greek_revival",
+      0.3488
+     ],
+     [
+      "gothic",
+      0.2156
+     ],
+     [
+      "palladian",
+      0.0437
+     ],
+     [
+      "georgian",
+      0.0347
+     ],
+     [
+      "queen_anne",
+      0.0288
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     2
+    ],
+    "all_styles_trained": true,
+    "all_found": true,
+    "any_found": true,
+    "share_found": 1.0,
+    "probability_on_true_styles": 0.28218454122543335,
+    "rank_score": 1.0,
+    "jaccard": 1.0
+   },
+   {
+    "building": "McGraw-Hill Building",
+    "styles": [
+     "international_style",
+     "art_deco"
+    ],
+    "guessed": [
+     "international_style",
+     "postmodern"
+    ],
+    "top5": [
+     [
+      "international_style",
+      0.6775
+     ],
+     [
+      "postmodern",
+      0.2249
+     ],
+     [
+      "chicago_school",
+      0.0175
+     ],
+     [
+      "art_deco",
+      0.0142
+     ],
+     [
+      "american_craftsman",
+      0.0054
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     4
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.34584712982177734,
+    "rank_score": 0.8333333333333334,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Jewish Museum Berlin",
+    "styles": [
+     "baroque",
+     "deconstructivism"
+    ],
+    "guessed": [
+     "deconstructivism",
+     "bauhaus"
+    ],
+    "top5": [
+     [
+      "deconstructivism",
+      0.9216
+     ],
+     [
+      "bauhaus",
+      0.0058
+     ],
+     [
+      "gothic",
+      0.0054
+     ],
+     [
+      "art_nouveau",
+      0.0053
+     ],
+     [
+      "achaemenid",
+      0.005
+     ]
+    ],
+    "rank_of_true": [
+     6,
+     1
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.46295052766799927,
+    "rank_score": 0.7777777777777778,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Binoculars Building",
+    "styles": [
+     "novelty",
+     "postmodern"
+    ],
+    "guessed": [
+     "deconstructivism",
+     "novelty"
+    ],
+    "top5": [
+     [
+      "deconstructivism",
+      0.1736
+     ],
+     [
+      "novelty",
+      0.1595
+     ],
+     [
+      "american_foursquare",
+      0.0667
+     ],
+     [
+      "art_deco",
+      0.0534
+     ],
+     [
+      "byzantine",
+      0.0464
+     ]
+    ],
+    "rank_of_true": [
+     2,
+     8
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.0983584001660347,
+    "rank_score": 0.4166666666666667,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Crossroads of the World",
+    "styles": [
+     "novelty",
+     "colonial"
+    ],
+    "guessed": [
+     "novelty",
+     "art_deco"
+    ],
+    "top5": [
+     [
+      "novelty",
+      0.3723
+     ],
+     [
+      "art_deco",
+      0.215
+     ],
+     [
+      "postmodern",
+      0.0692
+     ],
+     [
+      "international_style",
+      0.0312
+     ],
+     [
+      "beaux_arts",
+      0.0224
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     16
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.19376341998577118,
+    "rank_score": 0.7083333333333334,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Mount Morris Bank Building",
+    "styles": [
+     "queen_anne",
+     "romanesque"
+    ],
+    "guessed": [
+     "chicago_school",
+     "queen_anne"
+    ],
+    "top5": [
+     [
+      "chicago_school",
+      0.3189
+     ],
+     [
+      "queen_anne",
+      0.1708
+     ],
+     [
+      "art_nouveau",
+      0.0787
+     ],
+     [
+      "beaux_arts",
+      0.0562
+     ],
+     [
+      "greek_revival",
+      0.0369
+     ]
+    ],
+    "rank_of_true": [
+     2,
+     15
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.09318598359823227,
+    "rank_score": 0.37777777777777777,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Luray Norfolk and Western Passenger Station",
+    "styles": [
+     "tudor_revival",
+     "queen_anne"
+    ],
+    "guessed": [
+     "tudor_revival",
+     "american_craftsman"
+    ],
+    "top5": [
+     [
+      "tudor_revival",
+      0.4597
+     ],
+     [
+      "american_craftsman",
+      0.3382
+     ],
+     [
+      "art_nouveau",
+      0.0248
+     ],
+     [
+      "novelty",
+      0.0154
+     ],
+     [
+      "palladian",
+      0.0136
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     7
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.23559381067752838,
+    "rank_score": 0.7619047619047619,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Lovel D. Millikan House",
+    "styles": [
+     "american_foursquare",
+     "american_craftsman"
+    ],
+    "guessed": [
+     "american_foursquare",
+     "american_craftsman"
+    ],
+    "top5": [
+     [
+      "american_foursquare",
+      0.5469
+     ],
+     [
+      "american_craftsman",
+      0.217
+     ],
+     [
+      "byzantine",
+      0.0302
+     ],
+     [
+      "achaemenid",
+      0.0249
+     ],
+     [
+      "russian_revival",
+      0.015
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     2
+    ],
+    "all_styles_trained": true,
+    "all_found": true,
+    "any_found": true,
+    "share_found": 1.0,
+    "probability_on_true_styles": 0.38197746872901917,
+    "rank_score": 1.0,
+    "jaccard": 1.0
+   },
+   {
+    "building": "Tillman Shaw House",
+    "styles": [
+     "american_foursquare",
+     "colonial"
+    ],
+    "guessed": [
+     "american_foursquare",
+     "american_craftsman"
+    ],
+    "top5": [
+     [
+      "american_foursquare",
+      0.6578
+     ],
+     [
+      "american_craftsman",
+      0.118
+     ],
+     [
+      "tudor_revival",
+      0.0269
+     ],
+     [
+      "queen_anne",
+      0.0269
+     ],
+     [
+      "art_nouveau",
+      0.0222
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     24
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.33074378967285156,
+    "rank_score": 0.6944444444444445,
+    "jaccard": 0.3333333333333333
+   }
+  ]
+ }
+}

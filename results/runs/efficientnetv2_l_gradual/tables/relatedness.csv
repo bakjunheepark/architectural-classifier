@@ -1,0 +1,4 @@
+reference,errors,related_pairs,errors_on_related,share_on_related,by_chance,times_chance,p_value
+published,239.08,14,15.43,0.0645,0.0223,2.89,0.0136
+region,239.08,56,50.91,0.2129,0.0762,2.79,0.0003
+hybrids,239.08,59,47.05,0.1968,0.0663,2.97,0.0002

@@ -1,0 +1,26 @@
+style,name,cohort,region,train_images,train_buildings,largest_site_share,images,buildings,recall,precision,f1
+russian_revival,Russian Revival,canon25,Eastern Europe,108,52,0.1019,31,15,1.0,0.8857,0.9394
+ancient_egyptian,Ancient Egyptian,canon25,North Africa,127,4,0.9764,61,1,1.0,0.8243,0.9037
+gothic,Gothic,canon25,Europe,108,102,0.037,33,31,0.9697,0.9143,0.9412
+art_nouveau,Art Nouveau,canon25,Europe,287,134,0.0592,86,38,0.9535,0.8632,0.9061
+novelty,Novelty,canon25,North America,127,107,0.0315,38,31,0.9474,0.9,0.9231
+byzantine,Byzantine,canon25,Eastern Mediterranean,54,27,0.2963,16,7,0.9375,0.9375,0.9375
+postmodern,Postmodern,canon25,International,98,60,0.0918,28,17,0.9286,0.8667,0.8966
+baroque,Baroque,canon25,Europe,142,51,0.1127,41,14,0.9268,0.8444,0.8837
+chicago_school,Chicago School,canon25,North America,94,56,0.0745,27,16,0.9259,0.8929,0.9091
+romanesque,Romanesque,canon25,Europe,74,48,0.1351,21,13,0.9048,1.0,0.95
+queen_anne,Queen Anne,canon25,British Isles and North America,290,237,0.0241,83,68,0.9036,0.9036,0.9036
+greek_revival,Greek Revival,canon25,Europe and North America,216,161,0.0556,62,46,0.9032,0.8235,0.8615
+american_craftsman,American Craftsman,canon25,North America,131,118,0.0382,37,33,0.8919,0.75,0.8148
+deconstructivism,Deconstructivism,canon25,International,124,44,0.1452,35,11,0.8857,0.9118,0.8986
+colonial,Colonial,canon25,North America,107,51,0.0748,31,14,0.871,0.9643,0.9153
+tudor_revival,Tudor Revival,canon25,British Isles and North America,104,86,0.0385,30,24,0.8667,0.8966,0.8814
+international_style,International Style,canon25,International,134,86,0.0672,37,23,0.8108,0.8571,0.8333
+palladian,Palladian,canon25,Europe,75,37,0.16,20,10,0.75,0.7143,0.7317
+beaux_arts,Beaux-Arts,canon25,Europe and North America,124,72,0.0645,36,20,0.7222,0.619,0.6667
+art_deco,Art Deco,canon25,International,244,151,0.0943,69,43,0.6957,0.9231,0.7934
+georgian,Georgian,canon25,British Isles and North America,45,33,0.0889,12,8,0.6667,0.8889,0.7619
+bauhaus,Bauhaus,canon25,Europe,52,35,0.0962,13,9,0.5385,0.5,0.5185
+edwardian,Edwardian,canon25,British Isles,61,36,0.1967,17,9,0.4706,0.8889,0.6154
+american_foursquare,American Foursquare,canon25,North America,52,45,0.0577,15,12,0.2667,0.5714,0.3636
+achaemenid,Achaemenid,canon25,West Asia,53,2,0.7358,15,1,0.1333,1.0,0.2353

@@ -1,0 +1,3 @@
+cohort,styles,images,buildings,median_train_images,mean_recall,lowest_recall,styles_under_half
+added20,20,861,425,159.0,0.6733,0.0476,4
+canon25,25,894,514,108.0,0.6709,0.1176,5

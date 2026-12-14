@@ -1,0 +1,46 @@
+style,name,cohort,region,train_images,train_buildings,largest_site_share,images,buildings,recall,precision,f1
+ancient_egyptian,Ancient Egyptian,canon25,North Africa,127,4,0.9764,61,1,1.0,0.8714,0.9313
+maya,Maya,added20,Mesoamerica,228,56,0.6447,65,16,0.9846,0.9275,0.9552
+edo,Edo period,added20,East Asia,211,117,0.218,60,33,0.9667,0.8286,0.8923
+minangkabau,Minangkabau,added20,Southeast Asia,206,167,0.0631,59,48,0.9322,0.9322,0.9322
+russian_revival,Russian Revival,canon25,Eastern Europe,108,52,0.1019,31,15,0.9032,0.7368,0.8116
+novelty,Novelty,canon25,North America,127,107,0.0315,38,31,0.8947,0.7907,0.8395
+american_craftsman,American Craftsman,canon25,North America,131,118,0.0382,37,33,0.8919,0.825,0.8571
+mughal,Mughal,added20,South Asia,178,40,0.4831,35,11,0.8857,0.4189,0.5688
+queen_anne,Queen Anne,canon25,British Isles and North America,290,237,0.0241,83,68,0.8795,0.8022,0.8391
+buddhist,Buddhist,added20,Asia,148,104,0.1081,41,27,0.8537,0.5932,0.7
+balinese,Balinese,added20,Southeast Asia,112,67,0.2768,33,2,0.8485,0.9333,0.8889
+hausa,Hausa,added20,West Africa,134,115,0.0821,39,34,0.8462,0.7674,0.8049
+brutalist,Brutalist,added20,International,175,158,0.0457,51,45,0.8431,0.8269,0.835
+qing,Qing dynasty,added20,East Asia,197,45,0.5279,57,11,0.8421,0.7869,0.8136
+art_nouveau,Art Nouveau,canon25,Europe,287,134,0.0592,86,38,0.8372,0.72,0.7742
+greek_revival,Greek Revival,canon25,Europe and North America,216,161,0.0556,62,46,0.8226,0.6711,0.7391
+gothic,Gothic,canon25,Europe,108,102,0.037,33,31,0.8182,0.9,0.8571
+romanesque,Romanesque,canon25,Europe,74,48,0.1351,21,13,0.8095,0.6071,0.6939
+baroque,Baroque,canon25,Europe,142,51,0.1127,41,14,0.8049,0.8462,0.825
+deconstructivism,Deconstructivism,canon25,International,124,44,0.1452,35,11,0.7714,0.8438,0.806
+dravidian,Dravidian,added20,South Asia,166,55,0.6747,48,28,0.75,0.8571,0.8
+chicago_school,Chicago School,canon25,North America,94,56,0.0745,27,16,0.7407,0.7143,0.7273
+safavid,Safavid,added20,West Asia,225,23,0.1911,67,5,0.7313,0.7778,0.7538
+ottoman,Ottoman,added20,Anatolia and Eastern Mediterranean,217,158,0.1613,63,47,0.7143,0.6716,0.6923
+joseon,Joseon dynasty,added20,East Asia,152,63,0.5329,44,16,0.7045,0.8611,0.775
+international_style,International Style,canon25,International,134,86,0.0672,37,23,0.7027,0.7222,0.7123
+art_deco,Art Deco,canon25,International,244,151,0.0943,69,43,0.6812,0.7581,0.7176
+colonial,Colonial,canon25,North America,107,51,0.0748,31,14,0.6774,0.84,0.75
+amazigh,Amazigh,added20,North Africa,105,40,0.6286,31,29,0.6774,0.6562,0.6667
+tudor_revival,Tudor Revival,canon25,British Isles and North America,104,86,0.0385,30,24,0.6667,0.8,0.7273
+american_foursquare,American Foursquare,canon25,North America,52,45,0.0577,15,12,0.6667,1.0,0.8
+byzantine,Byzantine,canon25,Eastern Mediterranean,54,27,0.2963,16,7,0.625,0.8333,0.7143
+stalinist,Stalinist,added20,Eastern Europe,140,111,0.0857,40,31,0.6,0.6154,0.6076
+beaux_arts,Beaux-Arts,canon25,Europe and North America,124,72,0.0645,36,20,0.5833,0.4468,0.506
+postmodern,Postmodern,canon25,International,98,60,0.0918,28,17,0.5714,0.5926,0.5818
+swahili,Swahili,added20,East Africa,102,38,0.4608,30,11,0.5,0.8333,0.625
+achaemenid,Achaemenid,canon25,West Asia,53,2,0.7358,15,1,0.4,1.0,0.5714
+pueblo,Pueblo,added20,North America,45,1,1.0,13,2,0.3846,0.5556,0.4545
+palladian,Palladian,canon25,Europe,75,37,0.16,20,10,0.35,0.4375,0.3889
+bauhaus,Bauhaus,canon25,Europe,52,35,0.0962,13,9,0.3077,0.2667,0.2857
+georgian,Georgian,canon25,British Isles and North America,45,33,0.0889,12,8,0.25,0.4286,0.3158
+khmer,Khmer,added20,Southeast Asia,220,1,1.0,21,19,0.1905,0.5,0.2759
+moorish,Moorish,added20,Iberia and North Africa,150,17,0.5667,43,4,0.1628,0.5833,0.2545
+edwardian,Edwardian,canon25,British Isles,61,36,0.1967,17,9,0.1176,0.3333,0.1739
+jain,Jain,added20,South Asia,73,32,0.3151,21,6,0.0476,0.3333,0.0833

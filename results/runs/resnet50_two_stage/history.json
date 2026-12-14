@@ -1,0 +1,110 @@
+[
+ {
+  "epoch": 1,
+  "phase": "head",
+  "train_loss": 3.4955,
+  "train_accuracy": 0.1664,
+  "val_loss": 2.9947,
+  "val_accuracy": 0.2923,
+  "seconds": 450.7
+ },
+ {
+  "epoch": 2,
+  "phase": "head",
+  "train_loss": 2.4106,
+  "train_accuracy": 0.48,
+  "val_loss": 2.2679,
+  "val_accuracy": 0.4258,
+  "seconds": 8.9
+ },
+ {
+  "epoch": 3,
+  "phase": "head",
+  "train_loss": 1.8699,
+  "train_accuracy": 0.6026,
+  "val_loss": 2.0698,
+  "val_accuracy": 0.4718,
+  "seconds": 7.7
+ },
+ {
+  "epoch": 4,
+  "phase": "head",
+  "train_loss": 1.718,
+  "train_accuracy": 0.6389,
+  "val_loss": 2.0389,
+  "val_accuracy": 0.4776,
+  "seconds": 7.6
+ },
+ {
+  "epoch": 5,
+  "phase": "all layers",
+  "train_loss": 2.1943,
+  "train_accuracy": 0.4243,
+  "val_loss": 1.8349,
+  "val_accuracy": 0.4787,
+  "seconds": 12.0
+ },
+ {
+  "epoch": 6,
+  "phase": "all layers",
+  "train_loss": 1.1023,
+  "train_accuracy": 0.6861,
+  "val_loss": 1.5199,
+  "val_accuracy": 0.565,
+  "seconds": 12.0
+ },
+ {
+  "epoch": 7,
+  "phase": "all layers",
+  "train_loss": 0.6578,
+  "train_accuracy": 0.8157,
+  "val_loss": 1.4289,
+  "val_accuracy": 0.603,
+  "seconds": 12.0
+ },
+ {
+  "epoch": 8,
+  "phase": "all layers",
+  "train_loss": 0.3778,
+  "train_accuracy": 0.8956,
+  "val_loss": 1.4164,
+  "val_accuracy": 0.618,
+  "seconds": 12.0
+ },
+ {
+  "epoch": 9,
+  "phase": "all layers",
+  "train_loss": 0.2202,
+  "train_accuracy": 0.9447,
+  "val_loss": 1.4092,
+  "val_accuracy": 0.6467,
+  "seconds": 12.0
+ },
+ {
+  "epoch": 10,
+  "phase": "all layers",
+  "train_loss": 0.1286,
+  "train_accuracy": 0.9757,
+  "val_loss": 1.4196,
+  "val_accuracy": 0.649,
+  "seconds": 11.9
+ },
+ {
+  "epoch": 11,
+  "phase": "all layers",
+  "train_loss": 0.0912,
+  "train_accuracy": 0.9863,
+  "val_loss": 1.453,
+  "val_accuracy": 0.6433,
+  "seconds": 12.0
+ },
+ {
+  "epoch": 12,
+  "phase": "all layers",
+  "train_loss": 0.0795,
+  "train_accuracy": 0.9899,
+  "val_loss": 1.4292,
+  "val_accuracy": 0.6375,
+  "seconds": 12.0
+ }
+]

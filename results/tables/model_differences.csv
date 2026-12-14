@@ -1,0 +1,4 @@
+a,b,split,images,top1_a,top1_b,a_minus_b,low,high,buildings_a_better,buildings_b_better,p_value
+dinov2_vitl_finetune,dinov2_vitl_finetune.seed14,test,1755,0.8661,0.8707,-0.0046,-0.0178,0.0083,24,24,1.0
+dinov2_vitl_finetune,efficientnetv2_l_gradual,test,1755,0.8661,0.7419,0.1242,0.097,0.1547,180,31,0.0
+dinov2_vitl_finetune,resnet50_two_stage,test,1755,0.8661,0.6991,0.167,0.1337,0.2022,207,24,0.0

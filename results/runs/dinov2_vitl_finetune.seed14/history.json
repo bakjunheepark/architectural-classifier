@@ -1,0 +1,110 @@
+[
+ {
+  "epoch": 1,
+  "phase": "head",
+  "train_loss": 1.9869,
+  "train_accuracy": 0.645,
+  "val_loss": 0.83,
+  "val_accuracy": 0.8193,
+  "seconds": 57.2
+ },
+ {
+  "epoch": 2,
+  "phase": "head",
+  "train_loss": 1.0044,
+  "train_accuracy": 0.9178,
+  "val_loss": 0.7957,
+  "val_accuracy": 0.8205,
+  "seconds": 53.6
+ },
+ {
+  "epoch": 3,
+  "phase": "all layers",
+  "train_loss": 0.9338,
+  "train_accuracy": 0.9457,
+  "val_loss": 0.7464,
+  "val_accuracy": 0.8228,
+  "seconds": 160.8
+ },
+ {
+  "epoch": 4,
+  "phase": "all layers",
+  "train_loss": 0.833,
+  "train_accuracy": 0.9733,
+  "val_loss": 0.7256,
+  "val_accuracy": 0.8354,
+  "seconds": 161.3
+ },
+ {
+  "epoch": 5,
+  "phase": "all layers",
+  "train_loss": 0.7876,
+  "train_accuracy": 0.9821,
+  "val_loss": 0.7255,
+  "val_accuracy": 0.8412,
+  "seconds": 159.5
+ },
+ {
+  "epoch": 6,
+  "phase": "all layers",
+  "train_loss": 0.7484,
+  "train_accuracy": 0.9923,
+  "val_loss": 0.7235,
+  "val_accuracy": 0.8435,
+  "seconds": 159.9
+ },
+ {
+  "epoch": 7,
+  "phase": "all layers",
+  "train_loss": 0.7254,
+  "train_accuracy": 0.9955,
+  "val_loss": 0.687,
+  "val_accuracy": 0.8562,
+  "seconds": 162.0
+ },
+ {
+  "epoch": 8,
+  "phase": "all layers",
+  "train_loss": 0.7119,
+  "train_accuracy": 0.9981,
+  "val_loss": 0.701,
+  "val_accuracy": 0.8596,
+  "seconds": 162.6
+ },
+ {
+  "epoch": 9,
+  "phase": "all layers",
+  "train_loss": 0.7027,
+  "train_accuracy": 1.0,
+  "val_loss": 0.6809,
+  "val_accuracy": 0.8608,
+  "seconds": 162.3
+ },
+ {
+  "epoch": 10,
+  "phase": "all layers",
+  "train_loss": 0.7003,
+  "train_accuracy": 0.9998,
+  "val_loss": 0.6889,
+  "val_accuracy": 0.8619,
+  "seconds": 161.0
+ },
+ {
+  "epoch": 11,
+  "phase": "all layers",
+  "train_loss": 0.6997,
+  "train_accuracy": 0.9997,
+  "val_loss": 0.6873,
+  "val_accuracy": 0.8642,
+  "seconds": 162.0
+ },
+ {
+  "epoch": 12,
+  "phase": "all layers",
+  "train_loss": 0.6986,
+  "train_accuracy": 0.9998,
+  "val_loss": 0.6877,
+  "val_accuracy": 0.8608,
+  "seconds": 160.3
+ }
+]

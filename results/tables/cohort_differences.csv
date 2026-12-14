@@ -1,0 +1,2 @@
+a,b,split,images,top1_a,top1_b,a_minus_b,low,high,buildings_a_better,buildings_b_better,p_value
+dinov2_vitl_finetune.canon25,dinov2_vitl_finetune,test,894,0.8512,0.8479,0.0034,-0.0177,0.023,25,22,0.77087

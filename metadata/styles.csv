@@ -1,0 +1,46 @@
+key,name,cohort,region
+achaemenid,Achaemenid,canon25,West Asia
+american_craftsman,American Craftsman,canon25,North America
+american_foursquare,American Foursquare,canon25,North America
+ancient_egyptian,Ancient Egyptian,canon25,North Africa
+art_deco,Art Deco,canon25,International
+art_nouveau,Art Nouveau,canon25,Europe
+baroque,Baroque,canon25,Europe
+bauhaus,Bauhaus,canon25,Europe
+beaux_arts,Beaux-Arts,canon25,Europe and North America
+byzantine,Byzantine,canon25,Eastern Mediterranean
+chicago_school,Chicago School,canon25,North America
+colonial,Colonial,canon25,North America
+deconstructivism,Deconstructivism,canon25,International
+edwardian,Edwardian,canon25,British Isles
+georgian,Georgian,canon25,British Isles and North America
+gothic,Gothic,canon25,Europe
+greek_revival,Greek Revival,canon25,Europe and North America
+international_style,International Style,canon25,International
+novelty,Novelty,canon25,North America
+palladian,Palladian,canon25,Europe
+postmodern,Postmodern,canon25,International
+queen_anne,Queen Anne,canon25,British Isles and North America
+romanesque,Romanesque,canon25,Europe
+russian_revival,Russian Revival,canon25,Eastern Europe
+tudor_revival,Tudor Revival,canon25,British Isles and North America
+amazigh,Amazigh,added20,North Africa
+balinese,Balinese,added20,Southeast Asia
+brutalist,Brutalist,added20,International
+buddhist,Buddhist,added20,Asia
+dravidian,Dravidian,added20,South Asia
+edo,Edo period,added20,East Asia
+hausa,Hausa,added20,West Africa
+jain,Jain,added20,South Asia
+joseon,Joseon dynasty,added20,East Asia
+khmer,Khmer,added20,Southeast Asia
+maya,Maya,added20,Mesoamerica
+minangkabau,Minangkabau,added20,Southeast Asia
+moorish,Moorish,added20,Iberia and North Africa
+mughal,Mughal,added20,South Asia
+ottoman,Ottoman,added20,Anatolia and Eastern Mediterranean
+pueblo,Pueblo,added20,North America
+qing,Qing dynasty,added20,East Asia
+safavid,Safavid,added20,West Asia
+stalinist,Stalinist,added20,Eastern Europe
+swahili,Swahili,added20,East Africa

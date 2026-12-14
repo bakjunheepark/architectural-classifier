@@ -1,0 +1,4348 @@
+{
+ "run": "dinov2_vitl_finetune",
+ "split": "test",
+ "data": "8bcd626d841c",
+ "styles": {
+  "images": 1755,
+  "top1": 0.8661,
+  "top3": 0.959,
+  "mean_recall_over_styles": 0.8005,
+  "mean_f1_over_styles": 0.8052,
+  "top1_per_building": 0.8779,
+  "buildings": 939,
+  "top1_by_cohort": {
+   "added20": 0.885,
+   "canon25": 0.8479
+  },
+  "top1_on_confirmed_labels": 0.8531,
+  "images_with_confirmed_labels": 735,
+  "top1_by_label_evidence": {
+   "folder only": {
+    "images": 999,
+    "top1": 0.8769
+   },
+   "sourced": {
+    "images": 499,
+    "top1": 0.8236
+   },
+   "wikidata": {
+    "images": 257,
+    "top1": 0.9066
+   }
+  },
+  "calibration": {
+   "expected_calibration_error": 0.1053,
+   "mean_confidence": 0.7608,
+   "bins": [
+    {
+     "from": 0.0,
+     "images": 5,
+     "confidence": 0.0834,
+     "accuracy": 0.2
+    },
+    {
+     "from": 0.1,
+     "images": 42,
+     "confidence": 0.1603,
+     "accuracy": 0.4048
+    },
+    {
+     "from": 0.2,
+     "images": 52,
+     "confidence": 0.2514,
+     "accuracy": 0.4808
+    },
+    {
+     "from": 0.3,
+     "images": 84,
+     "confidence": 0.3504,
+     "accuracy": 0.5476
+    },
+    {
+     "from": 0.4,
+     "images": 83,
+     "confidence": 0.4498,
+     "accuracy": 0.6265
+    },
+    {
+     "from": 0.5,
+     "images": 63,
+     "confidence": 0.5489,
+     "accuracy": 0.6667
+    },
+    {
+     "from": 0.6,
+     "images": 102,
+     "confidence": 0.6576,
+     "accuracy": 0.7647
+    },
+    {
+     "from": 0.7,
+     "images": 188,
+     "confidence": 0.7572,
+     "accuracy": 0.8617
+    },
+    {
+     "from": 0.8,
+     "images": 690,
+     "confidence": 0.8625,
+     "accuracy": 0.9638
+    },
+    {
+     "from": 0.9,
+     "images": 446,
+     "confidence": 0.9171,
+     "accuracy": 0.9686
+    }
+   ]
+  },
+  "by_style": {
+   "achaemenid": {
+    "images": 15,
+    "buildings": 1,
+    "recall": 0.1333,
+    "precision": 1.0,
+    "f1": 0.2353,
+    "most_confused_with": "ancient_egyptian"
+   },
+   "amazigh": {
+    "images": 31,
+    "buildings": 29,
+    "recall": 0.8387,
+    "precision": 0.7879,
+    "f1": 0.8125,
+    "most_confused_with": "moorish"
+   },
+   "american_craftsman": {
+    "images": 37,
+    "buildings": 33,
+    "recall": 0.8378,
+    "precision": 0.8158,
+    "f1": 0.8267,
+    "most_confused_with": "american_foursquare"
+   },
+   "american_foursquare": {
+    "images": 15,
+    "buildings": 12,
+    "recall": 0.4,
+    "precision": 0.6667,
+    "f1": 0.5,
+    "most_confused_with": "american_craftsman"
+   },
+   "ancient_egyptian": {
+    "images": 61,
+    "buildings": 1,
+    "recall": 1.0,
+    "precision": 0.8243,
+    "f1": 0.9037,
+    "most_confused_with": ""
+   },
+   "art_deco": {
+    "images": 69,
+    "buildings": 43,
+    "recall": 0.6957,
+    "precision": 0.9057,
+    "f1": 0.7869,
+    "most_confused_with": "art_nouveau"
+   },
+   "art_nouveau": {
+    "images": 86,
+    "buildings": 38,
+    "recall": 0.9767,
+    "precision": 0.866,
+    "f1": 0.918,
+    "most_confused_with": "art_deco"
+   },
+   "balinese": {
+    "images": 33,
+    "buildings": 2,
+    "recall": 0.9697,
+    "precision": 1.0,
+    "f1": 0.9846,
+    "most_confused_with": "american_foursquare"
+   },
+   "baroque": {
+    "images": 41,
+    "buildings": 14,
+    "recall": 0.9024,
+    "precision": 1.0,
+    "f1": 0.9487,
+    "most_confused_with": "russian_revival"
+   },
+   "bauhaus": {
+    "images": 13,
+    "buildings": 9,
+    "recall": 0.5385,
+    "precision": 0.5833,
+    "f1": 0.56,
+    "most_confused_with": "brutalist"
+   },
+   "beaux_arts": {
+    "images": 36,
+    "buildings": 20,
+    "recall": 0.8611,
+    "precision": 0.6458,
+    "f1": 0.7381,
+    "most_confused_with": "international_style"
+   },
+   "brutalist": {
+    "images": 51,
+    "buildings": 45,
+    "recall": 0.9608,
+    "precision": 0.7903,
+    "f1": 0.8673,
+    "most_confused_with": "art_deco"
+   },
+   "buddhist": {
+    "images": 41,
+    "buildings": 27,
+    "recall": 0.9756,
+    "precision": 0.6557,
+    "f1": 0.7843,
+    "most_confused_with": "joseon"
+   },
+   "byzantine": {
+    "images": 16,
+    "buildings": 7,
+    "recall": 0.75,
+    "precision": 0.8571,
+    "f1": 0.8,
+    "most_confused_with": "ottoman"
+   },
+   "chicago_school": {
+    "images": 27,
+    "buildings": 16,
+    "recall": 0.9259,
+    "precision": 0.8621,
+    "f1": 0.8929,
+    "most_confused_with": "beaux_arts"
+   },
+   "colonial": {
+    "images": 31,
+    "buildings": 14,
+    "recall": 0.9032,
+    "precision": 0.9655,
+    "f1": 0.9333,
+    "most_confused_with": "art_nouveau"
+   },
+   "deconstructivism": {
+    "images": 35,
+    "buildings": 11,
+    "recall": 0.8571,
+    "precision": 0.9677,
+    "f1": 0.9091,
+    "most_confused_with": "postmodern"
+   },
+   "dravidian": {
+    "images": 48,
+    "buildings": 28,
+    "recall": 0.9375,
+    "precision": 0.9,
+    "f1": 0.9184,
+    "most_confused_with": "jain"
+   },
+   "edo": {
+    "images": 60,
+    "buildings": 33,
+    "recall": 1.0,
+    "precision": 1.0,
+    "f1": 1.0,
+    "most_confused_with": ""
+   },
+   "edwardian": {
+    "images": 17,
+    "buildings": 9,
+    "recall": 0.3529,
+    "precision": 1.0,
+    "f1": 0.5217,
+    "most_confused_with": "beaux_arts"
+   },
+   "georgian": {
+    "images": 12,
+    "buildings": 8,
+    "recall": 0.9167,
+    "precision": 0.7857,
+    "f1": 0.8462,
+    "most_confused_with": "greek_revival"
+   },
+   "gothic": {
+    "images": 33,
+    "buildings": 31,
+    "recall": 0.9697,
+    "precision": 0.9697,
+    "f1": 0.9697,
+    "most_confused_with": "colonial"
+   },
+   "greek_revival": {
+    "images": 62,
+    "buildings": 46,
+    "recall": 0.9032,
+    "precision": 0.8889,
+    "f1": 0.896,
+    "most_confused_with": "queen_anne"
+   },
+   "hausa": {
+    "images": 39,
+    "buildings": 34,
+    "recall": 0.9231,
+    "precision": 0.9231,
+    "f1": 0.9231,
+    "most_confused_with": "amazigh"
+   },
+   "international_style": {
+    "images": 37,
+    "buildings": 23,
+    "recall": 0.6757,
+    "precision": 0.8065,
+    "f1": 0.7353,
+    "most_confused_with": "brutalist"
+   },
+   "jain": {
+    "images": 21,
+    "buildings": 6,
+    "recall": 0.4286,
+    "precision": 0.6923,
+    "f1": 0.5294,
+    "most_confused_with": "mughal"
+   },
+   "joseon": {
+    "images": 44,
+    "buildings": 16,
+    "recall": 0.9773,
+    "precision": 0.9773,
+    "f1": 0.9773,
+    "most_confused_with": "qing"
+   },
+   "khmer": {
+    "images": 21,
+    "buildings": 19,
+    "recall": 0.0,
+    "precision": 0.0,
+    "f1": 0.0,
+    "most_confused_with": "buddhist"
+   },
+   "maya": {
+    "images": 65,
+    "buildings": 16,
+    "recall": 1.0,
+    "precision": 1.0,
+    "f1": 1.0,
+    "most_confused_with": ""
+   },
+   "minangkabau": {
+    "images": 59,
+    "buildings": 48,
+    "recall": 0.9831,
+    "precision": 0.9508,
+    "f1": 0.9667,
+    "most_confused_with": "swahili"
+   },
+   "moorish": {
+    "images": 43,
+    "buildings": 4,
+    "recall": 0.5814,
+    "precision": 0.625,
+    "f1": 0.6024,
+    "most_confused_with": "mughal"
+   },
+   "mughal": {
+    "images": 35,
+    "buildings": 11,
+    "recall": 0.8571,
+    "precision": 0.566,
+    "f1": 0.6818,
+    "most_confused_with": "ottoman"
+   },
+   "novelty": {
+    "images": 38,
+    "buildings": 31,
+    "recall": 0.8684,
+    "precision": 0.9429,
+    "f1": 0.9041,
+    "most_confused_with": "dravidian"
+   },
+   "ottoman": {
+    "images": 63,
+    "buildings": 47,
+    "recall": 1.0,
+    "precision": 0.7975,
+    "f1": 0.8873,
+    "most_confused_with": ""
+   },
+   "palladian": {
+    "images": 20,
+    "buildings": 10,
+    "recall": 0.7,
+    "precision": 0.8235,
+    "f1": 0.7568,
+    "most_confused_with": "greek_revival"
+   },
+   "postmodern": {
+    "images": 28,
+    "buildings": 17,
+    "recall": 0.8214,
+    "precision": 0.7667,
+    "f1": 0.7931,
+    "most_confused_with": "brutalist"
+   },
+   "pueblo": {
+    "images": 13,
+    "buildings": 2,
+    "recall": 0.4615,
+    "precision": 1.0,
+    "f1": 0.6316,
+    "most_confused_with": "amazigh"
+   },
+   "qing": {
+    "images": 57,
+    "buildings": 11,
+    "recall": 1.0,
+    "precision": 0.9828,
+    "f1": 0.9913,
+    "most_confused_with": ""
+   },
+   "queen_anne": {
+    "images": 83,
+    "buildings": 68,
+    "recall": 1.0,
+    "precision": 0.8384,
+    "f1": 0.9121,
+    "most_confused_with": ""
+   },
+   "romanesque": {
+    "images": 21,
+    "buildings": 13,
+    "recall": 0.9048,
+    "precision": 1.0,
+    "f1": 0.95,
+    "most_confused_with": "byzantine"
+   },
+   "russian_revival": {
+    "images": 31,
+    "buildings": 15,
+    "recall": 0.9677,
+    "precision": 0.8824,
+    "f1": 0.9231,
+    "most_confused_with": "byzantine"
+   },
+   "safavid": {
+    "images": 67,
+    "buildings": 5,
+    "recall": 0.9254,
+    "precision": 1.0,
+    "f1": 0.9612,
+    "most_confused_with": "ottoman"
+   },
+   "stalinist": {
+    "images": 40,
+    "buildings": 31,
+    "recall": 0.975,
+    "precision": 1.0,
+    "f1": 0.9873,
+    "most_confused_with": "art_nouveau"
+   },
+   "swahili": {
+    "images": 30,
+    "buildings": 11,
+    "recall": 0.5667,
+    "precision": 0.9444,
+    "f1": 0.7083,
+    "most_confused_with": "moorish"
+   },
+   "tudor_revival": {
+    "images": 30,
+    "buildings": 24,
+    "recall": 0.8,
+    "precision": 0.9231,
+    "f1": 0.8571,
+    "most_confused_with": "queen_anne"
+   }
+  },
+  "largest_confusions": [
+   {
+    "true": "khmer",
+    "predicted": "buddhist",
+    "images": 17,
+    "share_of_true": 0.81
+   },
+   {
+    "true": "achaemenid",
+    "predicted": "ancient_egyptian",
+    "images": 13,
+    "share_of_true": 0.867
+   },
+   {
+    "true": "moorish",
+    "predicted": "mughal",
+    "images": 13,
+    "share_of_true": 0.302
+   },
+   {
+    "true": "swahili",
+    "predicted": "moorish",
+    "images": 11,
+    "share_of_true": 0.367
+   },
+   {
+    "true": "art_deco",
+    "predicted": "art_nouveau",
+    "images": 9,
+    "share_of_true": 0.13
+   },
+   {
+    "true": "american_foursquare",
+    "predicted": "american_craftsman",
+    "images": 7,
+    "share_of_true": 0.467
+   },
+   {
+    "true": "edwardian",
+    "predicted": "beaux_arts",
+    "images": 7,
+    "share_of_true": 0.412
+   },
+   {
+    "true": "jain",
+    "predicted": "mughal",
+    "images": 6,
+    "share_of_true": 0.286
+   },
+   {
+    "true": "art_deco",
+    "predicted": "beaux_arts",
+    "images": 5,
+    "share_of_true": 0.072
+   },
+   {
+    "true": "international_style",
+    "predicted": "brutalist",
+    "images": 5,
+    "share_of_true": 0.135
+   },
+   {
+    "true": "palladian",
+    "predicted": "greek_revival",
+    "images": 5,
+    "share_of_true": 0.25
+   },
+   {
+    "true": "pueblo",
+    "predicted": "amazigh",
+    "images": 5,
+    "share_of_true": 0.385
+   },
+   {
+    "true": "tudor_revival",
+    "predicted": "queen_anne",
+    "images": 5,
+    "share_of_true": 0.167
+   },
+   {
+    "true": "bauhaus",
+    "predicted": "brutalist",
+    "images": 4,
+    "share_of_true": 0.308
+   },
+   {
+    "true": "greek_revival",
+    "predicted": "queen_anne",
+    "images": 4,
+    "share_of_true": 0.065
+   },
+   {
+    "true": "jain",
+    "predicted": "buddhist",
+    "images": 4,
+    "share_of_true": 0.19
+   },
+   {
+    "true": "moorish",
+    "predicted": "ottoman",
+    "images": 4,
+    "share_of_true": 0.093
+   },
+   {
+    "true": "amazigh",
+    "predicted": "moorish",
+    "images": 3,
+    "share_of_true": 0.097
+   },
+   {
+    "true": "baroque",
+    "predicted": "russian_revival",
+    "images": 3,
+    "share_of_true": 0.073
+   },
+   {
+    "true": "byzantine",
+    "predicted": "ottoman",
+    "images": 3,
+    "share_of_true": 0.188
+   }
+  ],
+  "top1_by_colour": {
+   "black_and_white": {
+    "images": 92,
+    "top1": 0.8587
+   },
+   "colour": {
+    "images": 1663,
+    "top1": 0.8665
+   }
+  },
+  "intervals": {
+   "top1": [
+    0.8316,
+    0.8989
+   ],
+   "top3": [
+    0.9431,
+    0.9726
+   ],
+   "mean_recall_over_styles": [
+    0.7761,
+    0.83
+   ]
+  },
+  "cohort_gap": {
+   "added20_minus_canon25": 0.0371,
+   "low": -0.029,
+   "high": 0.1061
+  }
+ },
+ "hybrids": {
+  "all": {
+   "buildings": 79,
+   "all_found": 0.2152,
+   "any_found": 0.8228,
+   "share_found": 0.5169,
+   "probability_on_true_styles": 0.2192,
+   "rank_score": 0.6676,
+   "jaccard": 0.416,
+   "intervals": {
+    "all_found": [
+     0.1392,
+     0.3165
+    ],
+    "any_found": [
+     0.7342,
+     0.8987
+    ],
+    "share_found": [
+     0.4473,
+     0.5823
+    ],
+    "probability_on_true_styles": [
+     0.188,
+     0.2487
+    ],
+    "rank_score": [
+     0.6093,
+     0.723
+    ],
+    "jaccard": [
+     0.3485,
+     0.4853
+    ]
+   }
+  },
+  "styles_all_trained": {
+   "buildings": 79,
+   "all_found": 0.2152,
+   "any_found": 0.8228,
+   "share_found": 0.5169,
+   "probability_on_true_styles": 0.2192,
+   "rank_score": 0.6676,
+   "jaccard": 0.416
+  },
+  "by_number_of_styles": {
+   "2": {
+    "buildings": 78,
+    "all_found": 0.2179,
+    "any_found": 0.8205,
+    "share_found": 0.5192,
+    "probability_on_true_styles": 0.2197,
+    "rank_score": 0.6688,
+    "jaccard": 0.4188
+   },
+   "3": {
+    "buildings": 1,
+    "all_found": 0.0,
+    "any_found": 1.0,
+    "share_found": 0.3333,
+    "probability_on_true_styles": 0.181,
+    "rank_score": 0.5755,
+    "jaccard": 0.2
+   }
+  },
+  "by_style": {
+   "american_craftsman": {
+    "buildings": 1,
+    "found": 1.0
+   },
+   "american_foursquare": {
+    "buildings": 2,
+    "found": 1.0
+   },
+   "ancient_egyptian": {
+    "buildings": 2,
+    "found": 0.0
+   },
+   "art_deco": {
+    "buildings": 11,
+    "found": 0.8182
+   },
+   "art_nouveau": {
+    "buildings": 2,
+    "found": 0.5
+   },
+   "balinese": {
+    "buildings": 2,
+    "found": 0.5
+   },
+   "baroque": {
+    "buildings": 6,
+    "found": 0.5
+   },
+   "beaux_arts": {
+    "buildings": 3,
+    "found": 0.6667
+   },
+   "brutalist": {
+    "buildings": 2,
+    "found": 1.0
+   },
+   "buddhist": {
+    "buildings": 7,
+    "found": 0.2857
+   },
+   "byzantine": {
+    "buildings": 6,
+    "found": 0.0
+   },
+   "chicago_school": {
+    "buildings": 2,
+    "found": 1.0
+   },
+   "colonial": {
+    "buildings": 14,
+    "found": 0.1429
+   },
+   "deconstructivism": {
+    "buildings": 1,
+    "found": 1.0
+   },
+   "dravidian": {
+    "buildings": 4,
+    "found": 0.75
+   },
+   "edo": {
+    "buildings": 1,
+    "found": 1.0
+   },
+   "edwardian": {
+    "buildings": 2,
+    "found": 1.0
+   },
+   "gothic": {
+    "buildings": 16,
+    "found": 0.5
+   },
+   "greek_revival": {
+    "buildings": 2,
+    "found": 1.0
+   },
+   "hausa": {
+    "buildings": 1,
+    "found": 0.0
+   },
+   "international_style": {
+    "buildings": 2,
+    "found": 0.5
+   },
+   "jain": {
+    "buildings": 3,
+    "found": 0.6667
+   },
+   "joseon": {
+    "buildings": 3,
+    "found": 0.3333
+   },
+   "khmer": {
+    "buildings": 2,
+    "found": 1.0
+   },
+   "maya": {
+    "buildings": 4,
+    "found": 0.0
+   },
+   "minangkabau": {
+    "buildings": 1,
+    "found": 1.0
+   },
+   "moorish": {
+    "buildings": 9,
+    "found": 0.1111
+   },
+   "mughal": {
+    "buildings": 8,
+    "found": 0.5
+   },
+   "novelty": {
+    "buildings": 2,
+    "found": 1.0
+   },
+   "ottoman": {
+    "buildings": 4,
+    "found": 0.75
+   },
+   "palladian": {
+    "buildings": 2,
+    "found": 0.5
+   },
+   "postmodern": {
+    "buildings": 2,
+    "found": 0.0
+   },
+   "pueblo": {
+    "buildings": 4,
+    "found": 0.5
+   },
+   "qing": {
+    "buildings": 4,
+    "found": 1.0
+   },
+   "queen_anne": {
+    "buildings": 2,
+    "found": 0.5
+   },
+   "romanesque": {
+    "buildings": 9,
+    "found": 0.6667
+   },
+   "russian_revival": {
+    "buildings": 1,
+    "found": 0.0
+   },
+   "safavid": {
+    "buildings": 3,
+    "found": 1.0
+   },
+   "stalinist": {
+    "buildings": 5,
+    "found": 0.4
+   },
+   "swahili": {
+    "buildings": 1,
+    "found": 1.0
+   },
+   "tudor_revival": {
+    "buildings": 1,
+    "found": 1.0
+   }
+  },
+  "apart": {
+   "colonial": {
+    "with": {
+     "buildings": 14,
+     "all_found": 0.0714,
+     "any_found": 0.7857,
+     "share_found": 0.4286,
+     "probability_on_true_styles": 0.1887,
+     "rank_score": 0.6196,
+     "jaccard": 0.3095
+    },
+    "without": {
+     "buildings": 65,
+     "all_found": 0.2462,
+     "any_found": 0.8308,
+     "share_found": 0.5359,
+     "probability_on_true_styles": 0.2258,
+     "rank_score": 0.6779,
+     "jaccard": 0.439
+    }
+   }
+  },
+  "buildings": [
+   {
+    "building": "Sagrada Família",
+    "styles": [
+     "gothic",
+     "art_nouveau"
+    ],
+    "guessed": [
+     "gothic",
+     "art_nouveau"
+    ],
+    "top5": [
+     [
+      "gothic",
+      0.1685
+     ],
+     [
+      "art_nouveau",
+      0.0775
+     ],
+     [
+      "novelty",
+      0.058
+     ],
+     [
+      "postmodern",
+      0.0576
+     ],
+     [
+      "amazigh",
+      0.0515
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     2
+    ],
+    "all_styles_trained": true,
+    "all_found": true,
+    "any_found": true,
+    "share_found": 1.0,
+    "probability_on_true_styles": 0.12302924692630768,
+    "rank_score": 1.0,
+    "jaccard": 1.0
+   },
+   {
+    "building": "Cathedral of Learning",
+    "styles": [
+     "gothic",
+     "art_deco"
+    ],
+    "guessed": [
+     "art_deco",
+     "postmodern"
+    ],
+    "top5": [
+     [
+      "art_deco",
+      0.4351
+     ],
+     [
+      "postmodern",
+      0.0781
+     ],
+     [
+      "gothic",
+      0.0488
+     ],
+     [
+      "international_style",
+      0.0435
+     ],
+     [
+      "beaux_arts",
+      0.0385
+     ]
+    ],
+    "rank_of_true": [
+     3,
+     1
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.2419377714395523,
+    "rank_score": 0.8888888888888888,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Tribune Tower",
+    "styles": [
+     "gothic",
+     "art_deco"
+    ],
+    "guessed": [
+     "international_style",
+     "art_deco"
+    ],
+    "top5": [
+     [
+      "international_style",
+      0.2053
+     ],
+     [
+      "art_deco",
+      0.1492
+     ],
+     [
+      "postmodern",
+      0.1067
+     ],
+     [
+      "beaux_arts",
+      0.0815
+     ],
+     [
+      "gothic",
+      0.0324
+     ]
+    ],
+    "rank_of_true": [
+     5,
+     2
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.09082280099391937,
+    "rank_score": 0.4666666666666666,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Sacré-Cœur Basilica",
+    "styles": [
+     "romanesque",
+     "byzantine"
+    ],
+    "guessed": [
+     "romanesque",
+     "baroque"
+    ],
+    "top5": [
+     [
+      "romanesque",
+      0.3208
+     ],
+     [
+      "baroque",
+      0.046
+     ],
+     [
+      "palladian",
+      0.0378
+     ],
+     [
+      "amazigh",
+      0.035
+     ],
+     [
+      "russian_revival",
+      0.0349
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     42
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.16289134323596954,
+    "rank_score": 0.6825396825396824,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Basilica of St. Francis of Assisi",
+    "styles": [
+     "romanesque",
+     "gothic"
+    ],
+    "guessed": [
+     "romanesque",
+     "gothic"
+    ],
+    "top5": [
+     [
+      "romanesque",
+      0.6413
+     ],
+     [
+      "gothic",
+      0.1413
+     ],
+     [
+      "queen_anne",
+      0.0178
+     ],
+     [
+      "brutalist",
+      0.0118
+     ],
+     [
+      "art_deco",
+      0.0106
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     2
+    ],
+    "all_styles_trained": true,
+    "all_found": true,
+    "any_found": true,
+    "share_found": 1.0,
+    "probability_on_true_styles": 0.3913012146949768,
+    "rank_score": 1.0,
+    "jaccard": 1.0
+   },
+   {
+    "building": "Los Angeles Central Library",
+    "styles": [
+     "ancient_egyptian",
+     "art_deco"
+    ],
+    "guessed": [
+     "art_deco",
+     "art_nouveau"
+    ],
+    "top5": [
+     [
+      "art_deco",
+      0.7085
+     ],
+     [
+      "art_nouveau",
+      0.0216
+     ],
+     [
+      "international_style",
+      0.0116
+     ],
+     [
+      "moorish",
+      0.0113
+     ],
+     [
+      "postmodern",
+      0.0107
+     ]
+    ],
+    "rank_of_true": [
+     16,
+     1
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.3579070270061493,
+    "rank_score": 0.7083333333333334,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "550 Madison Ave",
+    "styles": [
+     "postmodern",
+     "beaux_arts"
+    ],
+    "guessed": [
+     "international_style",
+     "deconstructivism"
+    ],
+    "top5": [
+     [
+      "international_style",
+      0.344
+     ],
+     [
+      "deconstructivism",
+      0.1022
+     ],
+     [
+      "postmodern",
+      0.0595
+     ],
+     [
+      "bauhaus",
+      0.0324
+     ],
+     [
+      "art_deco",
+      0.0303
+     ]
+    ],
+    "rank_of_true": [
+     3,
+     10
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": false,
+    "share_found": 0.0,
+    "probability_on_true_styles": 0.038255393505096436,
+    "rank_score": 0.2888888888888889,
+    "jaccard": 0.0
+   },
+   {
+    "building": "Neuschwanstein Castle",
+    "styles": [
+     "romanesque",
+     "gothic"
+    ],
+    "guessed": [
+     "romanesque",
+     "novelty"
+    ],
+    "top5": [
+     [
+      "romanesque",
+      0.133
+     ],
+     [
+      "novelty",
+      0.0546
+     ],
+     [
+      "art_nouveau",
+      0.0514
+     ],
+     [
+      "palladian",
+      0.0499
+     ],
+     [
+      "ottoman",
+      0.0452
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     6
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.08819611370563507,
+    "rank_score": 0.7777777777777778,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "St. Mark's Basilica",
+    "styles": [
+     "byzantine",
+     "gothic",
+     "romanesque"
+    ],
+    "guessed": [
+     "gothic",
+     "baroque",
+     "minangkabau"
+    ],
+    "top5": [
+     [
+      "gothic",
+      0.5328
+     ],
+     [
+      "baroque",
+      0.0984
+     ],
+     [
+      "minangkabau",
+      0.032
+     ],
+     [
+      "art_nouveau",
+      0.0177
+     ],
+     [
+      "moorish",
+      0.0141
+     ]
+    ],
+    "rank_of_true": [
+     34,
+     1,
+     39
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.3333333333333333,
+    "probability_on_true_styles": 0.181024432182312,
+    "rank_score": 0.5754833401892224,
+    "jaccard": 0.2
+   },
+   {
+    "building": "Pena Palace",
+    "styles": [
+     "gothic",
+     "moorish"
+    ],
+    "guessed": [
+     "amazigh",
+     "tudor_revival"
+    ],
+    "top5": [
+     [
+      "amazigh",
+      0.0881
+     ],
+     [
+      "tudor_revival",
+      0.0743
+     ],
+     [
+      "buddhist",
+      0.0481
+     ],
+     [
+      "art_deco",
+      0.045
+     ],
+     [
+      "gothic",
+      0.044
+     ]
+    ],
+    "rank_of_true": [
+     5,
+     7
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": false,
+    "share_found": 0.0,
+    "probability_on_true_styles": 0.041911665350198746,
+    "rank_score": 0.22857142857142856,
+    "jaccard": 0.0
+   },
+   {
+    "building": "Cathedral of St. John the Divine",
+    "styles": [
+     "romanesque",
+     "gothic"
+    ],
+    "guessed": [
+     "gothic",
+     "deconstructivism"
+    ],
+    "top5": [
+     [
+      "gothic",
+      0.8315
+     ],
+     [
+      "deconstructivism",
+      0.0133
+     ],
+     [
+      "beaux_arts",
+      0.008
+     ],
+     [
+      "tudor_revival",
+      0.008
+     ],
+     [
+      "art_nouveau",
+      0.0063
+     ]
+    ],
+    "rank_of_true": [
+     23,
+     1
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.41738617420196533,
+    "rank_score": 0.6956521739130435,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Flatiron Building",
+    "styles": [
+     "beaux_arts",
+     "chicago_school"
+    ],
+    "guessed": [
+     "chicago_school",
+     "beaux_arts"
+    ],
+    "top5": [
+     [
+      "chicago_school",
+      0.8756
+     ],
+     [
+      "beaux_arts",
+      0.0221
+     ],
+     [
+      "postmodern",
+      0.005
+     ],
+     [
+      "tudor_revival",
+      0.0035
+     ],
+     [
+      "amazigh",
+      0.0034
+     ]
+    ],
+    "rank_of_true": [
+     2,
+     1
+    ],
+    "all_styles_trained": true,
+    "all_found": true,
+    "any_found": true,
+    "share_found": 1.0,
+    "probability_on_true_styles": 0.4488540589809418,
+    "rank_score": 1.0,
+    "jaccard": 1.0
+   },
+   {
+    "building": "Carson Pirie Scott Building",
+    "styles": [
+     "chicago_school",
+     "art_nouveau"
+    ],
+    "guessed": [
+     "chicago_school",
+     "beaux_arts"
+    ],
+    "top5": [
+     [
+      "chicago_school",
+      0.5926
+     ],
+     [
+      "beaux_arts",
+      0.0572
+     ],
+     [
+      "queen_anne",
+      0.0502
+     ],
+     [
+      "international_style",
+      0.0152
+     ],
+     [
+      "postmodern",
+      0.0136
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     6
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.30259570479393005,
+    "rank_score": 0.7777777777777778,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Cathedral Basilica of St. Louis",
+    "styles": [
+     "romanesque",
+     "byzantine"
+    ],
+    "guessed": [
+     "romanesque",
+     "queen_anne"
+    ],
+    "top5": [
+     [
+      "romanesque",
+      0.5143
+     ],
+     [
+      "queen_anne",
+      0.0396
+     ],
+     [
+      "beaux_arts",
+      0.0323
+     ],
+     [
+      "american_craftsman",
+      0.0283
+     ],
+     [
+      "russian_revival",
+      0.0239
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     27
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.26131775975227356,
+    "rank_score": 0.691358024691358,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "General Electric Building",
+    "styles": [
+     "gothic",
+     "art_deco"
+    ],
+    "guessed": [
+     "art_deco",
+     "international_style"
+    ],
+    "top5": [
+     [
+      "art_deco",
+      0.1943
+     ],
+     [
+      "international_style",
+      0.1685
+     ],
+     [
+      "postmodern",
+      0.1103
+     ],
+     [
+      "chicago_school",
+      0.0558
+     ],
+     [
+      "gothic",
+      0.0521
+     ]
+    ],
+    "rank_of_true": [
+     5,
+     1
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.12321183830499649,
+    "rank_score": 0.7999999999999999,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Los Angeles Union Station",
+    "styles": [
+     "colonial",
+     "art_deco"
+    ],
+    "guessed": [
+     "art_deco",
+     "bauhaus"
+    ],
+    "top5": [
+     [
+      "art_deco",
+      0.3451
+     ],
+     [
+      "bauhaus",
+      0.0469
+     ],
+     [
+      "novelty",
+      0.0403
+     ],
+     [
+      "beaux_arts",
+      0.0355
+     ],
+     [
+      "stalinist",
+      0.0286
+     ]
+    ],
+    "rank_of_true": [
+     16,
+     1
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.18067336082458496,
+    "rank_score": 0.7083333333333334,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Boston Avenue Methodist Church",
+    "styles": [
+     "gothic",
+     "art_deco"
+    ],
+    "guessed": [
+     "art_deco",
+     "gothic"
+    ],
+    "top5": [
+     [
+      "art_deco",
+      0.8607
+     ],
+     [
+      "gothic",
+      0.0088
+     ],
+     [
+      "postmodern",
+      0.007
+     ],
+     [
+      "tudor_revival",
+      0.0064
+     ],
+     [
+      "beaux_arts",
+      0.0061
+     ]
+    ],
+    "rank_of_true": [
+     2,
+     1
+    ],
+    "all_styles_trained": true,
+    "all_found": true,
+    "any_found": true,
+    "share_found": 1.0,
+    "probability_on_true_styles": 0.43478086590766907,
+    "rank_score": 1.0,
+    "jaccard": 1.0
+   },
+   {
+    "building": "Palais Garnier",
+    "styles": [
+     "beaux_arts",
+     "baroque"
+    ],
+    "guessed": [
+     "beaux_arts",
+     "art_nouveau"
+    ],
+    "top5": [
+     [
+      "beaux_arts",
+      0.2349
+     ],
+     [
+      "art_nouveau",
+      0.0746
+     ],
+     [
+      "art_deco",
+      0.0705
+     ],
+     [
+      "safavid",
+      0.036
+     ],
+     [
+      "romanesque",
+      0.0311
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     24
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.12470030784606934,
+    "rank_score": 0.6944444444444445,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Nuruosmaniye Mosque",
+    "styles": [
+     "ottoman",
+     "baroque"
+    ],
+    "guessed": [
+     "ottoman",
+     "beaux_arts"
+    ],
+    "top5": [
+     [
+      "ottoman",
+      0.8326
+     ],
+     [
+      "beaux_arts",
+      0.0102
+     ],
+     [
+      "gothic",
+      0.0095
+     ],
+     [
+      "mughal",
+      0.0091
+     ],
+     [
+      "american_craftsman",
+      0.0082
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     20
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.41796180605888367,
+    "rank_score": 0.7000000000000001,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Ortaköy Mosque",
+    "styles": [
+     "ottoman",
+     "baroque"
+    ],
+    "guessed": [
+     "ottoman",
+     "queen_anne"
+    ],
+    "top5": [
+     [
+      "ottoman",
+      0.3914
+     ],
+     [
+      "queen_anne",
+      0.0321
+     ],
+     [
+      "russian_revival",
+      0.0279
+     ],
+     [
+      "gothic",
+      0.0277
+     ],
+     [
+      "international_style",
+      0.0272
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     7
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.20808938145637512,
+    "rank_score": 0.7619047619047619,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Lala Mustafa Pasha Mosque",
+    "styles": [
+     "gothic",
+     "ottoman"
+    ],
+    "guessed": [
+     "gothic",
+     "brutalist"
+    ],
+    "top5": [
+     [
+      "gothic",
+      0.7771
+     ],
+     [
+      "brutalist",
+      0.0109
+     ],
+     [
+      "tudor_revival",
+      0.0103
+     ],
+     [
+      "pueblo",
+      0.0099
+     ],
+     [
+      "colonial",
+      0.0092
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     8
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.39209410548210144,
+    "rank_score": 0.75,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Tiled Kiosk (Çinili Köşk)",
+    "styles": [
+     "safavid",
+     "ottoman"
+    ],
+    "guessed": [
+     "ottoman",
+     "safavid"
+    ],
+    "top5": [
+     [
+      "ottoman",
+      0.7884
+     ],
+     [
+      "safavid",
+      0.0152
+     ],
+     [
+      "gothic",
+      0.0128
+     ],
+     [
+      "palladian",
+      0.0102
+     ],
+     [
+      "mughal",
+      0.0098
+     ]
+    ],
+    "rank_of_true": [
+     2,
+     1
+    ],
+    "all_styles_trained": true,
+    "all_found": true,
+    "any_found": true,
+    "share_found": 1.0,
+    "probability_on_true_styles": 0.40177807211875916,
+    "rank_score": 1.0,
+    "jaccard": 1.0
+   },
+   {
+    "building": "Seville Cathedral with the Giralda",
+    "styles": [
+     "gothic",
+     "moorish"
+    ],
+    "guessed": [
+     "gothic",
+     "moorish"
+    ],
+    "top5": [
+     [
+      "gothic",
+      0.3585
+     ],
+     [
+      "moorish",
+      0.2426
+     ],
+     [
+      "colonial",
+      0.0297
+     ],
+     [
+      "romanesque",
+      0.0192
+     ],
+     [
+      "art_nouveau",
+      0.0167
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     2
+    ],
+    "all_styles_trained": true,
+    "all_found": true,
+    "any_found": true,
+    "share_found": 1.0,
+    "probability_on_true_styles": 0.3005474805831909,
+    "rank_score": 1.0,
+    "jaccard": 1.0
+   },
+   {
+    "building": "Church of San Tirso, Sahagún",
+    "styles": [
+     "romanesque",
+     "moorish"
+    ],
+    "guessed": [
+     "romanesque",
+     "byzantine"
+    ],
+    "top5": [
+     [
+      "romanesque",
+      0.5629
+     ],
+     [
+      "byzantine",
+      0.1538
+     ],
+     [
+      "georgian",
+      0.0169
+     ],
+     [
+      "russian_revival",
+      0.0166
+     ],
+     [
+      "ancient_egyptian",
+      0.0116
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     27
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.28428784012794495,
+    "rank_score": 0.691358024691358,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Dohány Street Synagogue",
+    "styles": [
+     "moorish",
+     "byzantine"
+    ],
+    "guessed": [
+     "art_nouveau",
+     "russian_revival"
+    ],
+    "top5": [
+     [
+      "art_nouveau",
+      0.1709
+     ],
+     [
+      "russian_revival",
+      0.0591
+     ],
+     [
+      "moorish",
+      0.0548
+     ],
+     [
+      "bauhaus",
+      0.0493
+     ],
+     [
+      "romanesque",
+      0.0476
+     ]
+    ],
+    "rank_of_true": [
+     3,
+     14
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": false,
+    "share_found": 0.0,
+    "probability_on_true_styles": 0.0392557755112648,
+    "rank_score": 0.2698412698412698,
+    "jaccard": 0.0
+   },
+   {
+    "building": "Great Synagogue of Florence",
+    "styles": [
+     "moorish",
+     "byzantine"
+    ],
+    "guessed": [
+     "russian_revival",
+     "romanesque"
+    ],
+    "top5": [
+     [
+      "russian_revival",
+      0.1637
+     ],
+     [
+      "romanesque",
+      0.0916
+     ],
+     [
+      "art_nouveau",
+      0.0744
+     ],
+     [
+      "american_craftsman",
+      0.038
+     ],
+     [
+      "edwardian",
+      0.0372
+     ]
+    ],
+    "rank_of_true": [
+     6,
+     21
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": false,
+    "share_found": 0.0,
+    "probability_on_true_styles": 0.02521664649248123,
+    "rank_score": 0.14285714285714285,
+    "jaccard": 0.0
+   },
+   {
+    "building": "Wazir Khan Mosque",
+    "styles": [
+     "mughal",
+     "safavid"
+    ],
+    "guessed": [
+     "mughal",
+     "safavid"
+    ],
+    "top5": [
+     [
+      "mughal",
+      0.8985
+     ],
+     [
+      "safavid",
+      0.006
+     ],
+     [
+      "art_nouveau",
+      0.0037
+     ],
+     [
+      "postmodern",
+      0.0034
+     ],
+     [
+      "achaemenid",
+      0.0033
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     2
+    ],
+    "all_styles_trained": true,
+    "all_found": true,
+    "any_found": true,
+    "share_found": 1.0,
+    "probability_on_true_styles": 0.45224910974502563,
+    "rank_score": 1.0,
+    "jaccard": 1.0
+   },
+   {
+    "building": "Chini ka Rauza",
+    "styles": [
+     "mughal",
+     "safavid"
+    ],
+    "guessed": [
+     "mughal",
+     "safavid"
+    ],
+    "top5": [
+     [
+      "mughal",
+      0.8849
+     ],
+     [
+      "safavid",
+      0.0037
+     ],
+     [
+      "deconstructivism",
+      0.0037
+     ],
+     [
+      "achaemenid",
+      0.0034
+     ],
+     [
+      "colonial",
+      0.0034
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     2
+    ],
+    "all_styles_trained": true,
+    "all_found": true,
+    "any_found": true,
+    "share_found": 1.0,
+    "probability_on_true_styles": 0.444283664226532,
+    "rank_score": 1.0,
+    "jaccard": 1.0
+   },
+   {
+    "building": "Rashtrapati Bhavan",
+    "styles": [
+     "mughal",
+     "buddhist"
+    ],
+    "guessed": [
+     "mughal",
+     "jain"
+    ],
+    "top5": [
+     [
+      "mughal",
+      0.4926
+     ],
+     [
+      "jain",
+      0.0547
+     ],
+     [
+      "beaux_arts",
+      0.054
+     ],
+     [
+      "art_deco",
+      0.0252
+     ],
+     [
+      "american_craftsman",
+      0.0191
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     18
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.2518048882484436,
+    "rank_score": 0.7037037037037037,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Victoria Memorial",
+    "styles": [
+     "mughal",
+     "edwardian"
+    ],
+    "guessed": [
+     "edwardian",
+     "jain"
+    ],
+    "top5": [
+     [
+      "edwardian",
+      0.1807
+     ],
+     [
+      "jain",
+      0.0906
+     ],
+     [
+      "art_deco",
+      0.0693
+     ],
+     [
+      "romanesque",
+      0.0389
+     ],
+     [
+      "beaux_arts",
+      0.0385
+     ]
+    ],
+    "rank_of_true": [
+     24,
+     1
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.0970870852470398,
+    "rank_score": 0.6944444444444445,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Lahore Museum",
+    "styles": [
+     "mughal",
+     "colonial"
+    ],
+    "guessed": [
+     "mughal",
+     "jain"
+    ],
+    "top5": [
+     [
+      "mughal",
+      0.534
+     ],
+     [
+      "jain",
+      0.1081
+     ],
+     [
+      "art_nouveau",
+      0.0376
+     ],
+     [
+      "art_deco",
+      0.021
+     ],
+     [
+      "romanesque",
+      0.0206
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     16
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.27116215229034424,
+    "rank_score": 0.7083333333333334,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Mysore Palace",
+    "styles": [
+     "mughal",
+     "gothic"
+    ],
+    "guessed": [
+     "jain",
+     "romanesque"
+    ],
+    "top5": [
+     [
+      "jain",
+      0.2159
+     ],
+     [
+      "romanesque",
+      0.0571
+     ],
+     [
+      "colonial",
+      0.0443
+     ],
+     [
+      "chicago_school",
+      0.0429
+     ],
+     [
+      "edwardian",
+      0.0399
+     ]
+    ],
+    "rank_of_true": [
+     13,
+     6
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": false,
+    "share_found": 0.0,
+    "probability_on_true_styles": 0.029996322467923164,
+    "rank_score": 0.1623931623931624,
+    "jaccard": 0.0
+   },
+   {
+    "building": "Nalanda Gedige",
+    "styles": [
+     "dravidian",
+     "buddhist"
+    ],
+    "guessed": [
+     "jain",
+     "khmer"
+    ],
+    "top5": [
+     [
+      "jain",
+      0.394
+     ],
+     [
+      "khmer",
+      0.257
+     ],
+     [
+      "dravidian",
+      0.0462
+     ],
+     [
+      "maya",
+      0.0278
+     ],
+     [
+      "bauhaus",
+      0.0107
+     ]
+    ],
+    "rank_of_true": [
+     3,
+     27
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": false,
+    "share_found": 0.0,
+    "probability_on_true_styles": 0.026146160438656807,
+    "rank_score": 0.24691358024691357,
+    "jaccard": 0.0
+   },
+   {
+    "building": "Chavundaraya Basadi",
+    "styles": [
+     "jain",
+     "dravidian"
+    ],
+    "guessed": [
+     "dravidian",
+     "jain"
+    ],
+    "top5": [
+     [
+      "dravidian",
+      0.4416
+     ],
+     [
+      "jain",
+      0.2782
+     ],
+     [
+      "moorish",
+      0.013
+     ],
+     [
+      "russian_revival",
+      0.0088
+     ],
+     [
+      "amazigh",
+      0.0088
+     ]
+    ],
+    "rank_of_true": [
+     2,
+     1
+    ],
+    "all_styles_trained": true,
+    "all_found": true,
+    "any_found": true,
+    "share_found": 1.0,
+    "probability_on_true_styles": 0.35993683338165283,
+    "rank_score": 1.0,
+    "jaccard": 1.0
+   },
+   {
+    "building": "Trilokyanatha Temple, Tiruparuthikundram",
+    "styles": [
+     "jain",
+     "dravidian"
+    ],
+    "guessed": [
+     "dravidian",
+     "buddhist"
+    ],
+    "top5": [
+     [
+      "dravidian",
+      0.5489
+     ],
+     [
+      "buddhist",
+      0.0605
+     ],
+     [
+      "jain",
+      0.0504
+     ],
+     [
+      "beaux_arts",
+      0.0361
+     ],
+     [
+      "russian_revival",
+      0.0157
+     ]
+    ],
+    "rank_of_true": [
+     3,
+     1
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.29964202642440796,
+    "rank_score": 0.8888888888888888,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Meguti Jain Temple",
+    "styles": [
+     "jain",
+     "dravidian"
+    ],
+    "guessed": [
+     "jain",
+     "dravidian"
+    ],
+    "top5": [
+     [
+      "jain",
+      0.893
+     ],
+     [
+      "dravidian",
+      0.022
+     ],
+     [
+      "khmer",
+      0.0057
+     ],
+     [
+      "bauhaus",
+      0.0037
+     ],
+     [
+      "pueblo",
+      0.0036
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     2
+    ],
+    "all_styles_trained": true,
+    "all_found": true,
+    "any_found": true,
+    "share_found": 1.0,
+    "probability_on_true_styles": 0.45753243565559387,
+    "rank_score": 1.0,
+    "jaccard": 1.0
+   },
+   {
+    "building": "Former Glover House",
+    "styles": [
+     "colonial",
+     "edo"
+    ],
+    "guessed": [
+     "edo",
+     "ottoman"
+    ],
+    "top5": [
+     [
+      "edo",
+      0.6054
+     ],
+     [
+      "ottoman",
+      0.0277
+     ],
+     [
+      "qing",
+      0.0191
+     ],
+     [
+      "postmodern",
+      0.0183
+     ],
+     [
+      "novelty",
+      0.0173
+     ]
+    ],
+    "rank_of_true": [
+     8,
+     1
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.3093855679035187,
+    "rank_score": 0.75,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Kanagawa Prefectural Government Office Main Building",
+    "styles": [
+     "art_deco",
+     "buddhist"
+    ],
+    "guessed": [
+     "art_deco",
+     "beaux_arts"
+    ],
+    "top5": [
+     [
+      "art_deco",
+      0.5849
+     ],
+     [
+      "beaux_arts",
+      0.0467
+     ],
+     [
+      "american_craftsman",
+      0.0197
+     ],
+     [
+      "byzantine",
+      0.0159
+     ],
+     [
+      "romanesque",
+      0.0139
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     17
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.2974385619163513,
+    "rank_score": 0.7058823529411765,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Seokpajeong Pavilion (Heungseon Daewongun's villa)",
+    "styles": [
+     "joseon",
+     "qing"
+    ],
+    "guessed": [
+     "qing",
+     "edo"
+    ],
+    "top5": [
+     [
+      "qing",
+      0.2534
+     ],
+     [
+      "edo",
+      0.0703
+     ],
+     [
+      "joseon",
+      0.0653
+     ],
+     [
+      "ottoman",
+      0.0362
+     ],
+     [
+      "minangkabau",
+      0.0357
+     ]
+    ],
+    "rank_of_true": [
+     3,
+     1
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.15938562154769897,
+    "rank_score": 0.8888888888888888,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Seoul Anglican Cathedral",
+    "styles": [
+     "romanesque",
+     "joseon"
+    ],
+    "guessed": [
+     "romanesque",
+     "byzantine"
+    ],
+    "top5": [
+     [
+      "romanesque",
+      0.7383
+     ],
+     [
+      "byzantine",
+      0.0261
+     ],
+     [
+      "beaux_arts",
+      0.0191
+     ],
+     [
+      "american_craftsman",
+      0.0153
+     ],
+     [
+      "american_foursquare",
+      0.0138
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     34
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.3709385395050049,
+    "rank_score": 0.6862745098039215,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Pyongyang Grand Theatre",
+    "styles": [
+     "stalinist",
+     "joseon"
+    ],
+    "guessed": [
+     "joseon",
+     "stalinist"
+    ],
+    "top5": [
+     [
+      "joseon",
+      0.1813
+     ],
+     [
+      "stalinist",
+      0.0636
+     ],
+     [
+      "qing",
+      0.053
+     ],
+     [
+      "greek_revival",
+      0.0502
+     ],
+     [
+      "buddhist",
+      0.0455
+     ]
+    ],
+    "rank_of_true": [
+     2,
+     1
+    ],
+    "all_styles_trained": true,
+    "all_found": true,
+    "any_found": true,
+    "share_found": 1.0,
+    "probability_on_true_styles": 0.12246132642030716,
+    "rank_score": 1.0,
+    "jaccard": 1.0
+   },
+   {
+    "building": "Yonghe Temple",
+    "styles": [
+     "qing",
+     "buddhist"
+    ],
+    "guessed": [
+     "qing",
+     "joseon"
+    ],
+    "top5": [
+     [
+      "qing",
+      0.8764
+     ],
+     [
+      "joseon",
+      0.0077
+     ],
+     [
+      "international_style",
+      0.0053
+     ],
+     [
+      "colonial",
+      0.0046
+     ],
+     [
+      "mughal",
+      0.0044
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     38
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.43912309408187866,
+    "rank_score": 0.6842105263157895,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Beijing Railway Station",
+    "styles": [
+     "stalinist",
+     "qing"
+    ],
+    "guessed": [
+     "buddhist",
+     "qing"
+    ],
+    "top5": [
+     [
+      "buddhist",
+      0.1515
+     ],
+     [
+      "qing",
+      0.0941
+     ],
+     [
+      "art_deco",
+      0.0826
+     ],
+     [
+      "postmodern",
+      0.0607
+     ],
+     [
+      "safavid",
+      0.0346
+     ]
+    ],
+    "rank_of_true": [
+     23,
+     2
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.054197654128074646,
+    "rank_score": 0.36231884057971014,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "White Dagoba and Yong'an Temple, Jade Islet (Qionghua Island), Beihai Park",
+    "styles": [
+     "buddhist",
+     "qing"
+    ],
+    "guessed": [
+     "qing",
+     "buddhist"
+    ],
+    "top5": [
+     [
+      "qing",
+      0.3604
+     ],
+     [
+      "buddhist",
+      0.0576
+     ],
+     [
+      "joseon",
+      0.0524
+     ],
+     [
+      "novelty",
+      0.0251
+     ],
+     [
+      "mughal",
+      0.024
+     ]
+    ],
+    "rank_of_true": [
+     2,
+     1
+    ],
+    "all_styles_trained": true,
+    "all_found": true,
+    "any_found": true,
+    "share_found": 1.0,
+    "probability_on_true_styles": 0.20900081098079681,
+    "rank_score": 1.0,
+    "jaccard": 1.0
+   },
+   {
+    "building": "Old Boma (German Boma), Bagamoyo",
+    "styles": [
+     "swahili",
+     "colonial"
+    ],
+    "guessed": [
+     "swahili",
+     "mughal"
+    ],
+    "top5": [
+     [
+      "swahili",
+      0.3992
+     ],
+     [
+      "mughal",
+      0.1167
+     ],
+     [
+      "jain",
+      0.0403
+     ],
+     [
+      "tudor_revival",
+      0.0397
+     ],
+     [
+      "art_deco",
+      0.0271
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     6
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.21303394436836243,
+    "rank_score": 0.7777777777777778,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "High Court of Zanzibar (Korti Kuu)",
+    "styles": [
+     "moorish",
+     "colonial"
+    ],
+    "guessed": [
+     "swahili",
+     "jain"
+    ],
+    "top5": [
+     [
+      "swahili",
+      0.7851
+     ],
+     [
+      "jain",
+      0.0316
+     ],
+     [
+      "novelty",
+      0.0096
+     ],
+     [
+      "mughal",
+      0.0083
+     ],
+     [
+      "ottoman",
+      0.0078
+     ]
+    ],
+    "rank_of_true": [
+     7,
+     17
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": false,
+    "share_found": 0.0,
+    "probability_on_true_styles": 0.0061519392766058445,
+    "rank_score": 0.13445378151260504,
+    "jaccard": 0.0
+   },
+   {
+    "building": "Lugard Hall (Kaduna State House of Assembly)",
+    "styles": [
+     "hausa",
+     "colonial"
+    ],
+    "guessed": [
+     "swahili",
+     "art_deco"
+    ],
+    "top5": [
+     [
+      "swahili",
+      0.2349
+     ],
+     [
+      "art_deco",
+      0.2062
+     ],
+     [
+      "hausa",
+      0.0464
+     ],
+     [
+      "colonial",
+      0.0348
+     ],
+     [
+      "minangkabau",
+      0.0305
+     ]
+    ],
+    "rank_of_true": [
+     3,
+     4
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": false,
+    "share_found": 0.0,
+    "probability_on_true_styles": 0.04063403978943825,
+    "rank_score": 0.38888888888888884,
+    "jaccard": 0.0
+   },
+   {
+    "building": "450 Sutter Street",
+    "styles": [
+     "art_deco",
+     "maya"
+    ],
+    "guessed": [
+     "art_deco",
+     "international_style"
+    ],
+    "top5": [
+     [
+      "art_deco",
+      0.4056
+     ],
+     [
+      "international_style",
+      0.1995
+     ],
+     [
+      "chicago_school",
+      0.0817
+     ],
+     [
+      "safavid",
+      0.0183
+     ],
+     [
+      "postmodern",
+      0.013
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     24
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.2062731683254242,
+    "rank_score": 0.6944444444444445,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Mayan Theater (Denver)",
+    "styles": [
+     "maya",
+     "art_deco"
+    ],
+    "guessed": [
+     "art_deco",
+     "novelty"
+    ],
+    "top5": [
+     [
+      "art_deco",
+      0.7952
+     ],
+     [
+      "novelty",
+      0.0211
+     ],
+     [
+      "buddhist",
+      0.0116
+     ],
+     [
+      "art_nouveau",
+      0.0108
+     ],
+     [
+      "safavid",
+      0.0078
+     ]
+    ],
+    "rank_of_true": [
+     28,
+     1
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.3993595540523529,
+    "rank_score": 0.6904761904761906,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "United Office Building",
+    "styles": [
+     "art_deco",
+     "maya"
+    ],
+    "guessed": [
+     "chicago_school",
+     "international_style"
+    ],
+    "top5": [
+     [
+      "chicago_school",
+      0.2592
+     ],
+     [
+      "international_style",
+      0.113
+     ],
+     [
+      "art_deco",
+      0.0948
+     ],
+     [
+      "beaux_arts",
+      0.0891
+     ],
+     [
+      "postmodern",
+      0.0499
+     ]
+    ],
+    "rank_of_true": [
+     3,
+     17
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": false,
+    "share_found": 0.0,
+    "probability_on_true_styles": 0.05309518426656723,
+    "rank_score": 0.26143790849673204,
+    "jaccard": 0.0
+   },
+   {
+    "building": "National Assembly Building of Belize",
+    "styles": [
+     "brutalist",
+     "maya"
+    ],
+    "guessed": [
+     "brutalist",
+     "art_deco"
+    ],
+    "top5": [
+     [
+      "brutalist",
+      0.7596
+     ],
+     [
+      "art_deco",
+      0.0302
+     ],
+     [
+      "swahili",
+      0.0111
+     ],
+     [
+      "minangkabau",
+      0.0109
+     ],
+     [
+      "mughal",
+      0.0098
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     23
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.3819676339626312,
+    "rank_score": 0.6956521739130435,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "New Mexico Museum of Art",
+    "styles": [
+     "pueblo",
+     "colonial"
+    ],
+    "guessed": [
+     "pueblo",
+     "hausa"
+    ],
+    "top5": [
+     [
+      "pueblo",
+      0.4084
+     ],
+     [
+      "hausa",
+      0.1231
+     ],
+     [
+      "colonial",
+      0.0602
+     ],
+     [
+      "art_deco",
+      0.0267
+     ],
+     [
+      "beaux_arts",
+      0.0263
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     3
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.23432298004627228,
+    "rank_score": 0.8888888888888888,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Palace of the Governors",
+    "styles": [
+     "pueblo",
+     "colonial"
+    ],
+    "guessed": [
+     "pueblo",
+     "colonial"
+    ],
+    "top5": [
+     [
+      "pueblo",
+      0.3772
+     ],
+     [
+      "colonial",
+      0.1251
+     ],
+     [
+      "hausa",
+      0.0538
+     ],
+     [
+      "greek_revival",
+      0.0327
+     ],
+     [
+      "beaux_arts",
+      0.0306
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     2
+    ],
+    "all_styles_trained": true,
+    "all_found": true,
+    "any_found": true,
+    "share_found": 1.0,
+    "probability_on_true_styles": 0.251154363155365,
+    "rank_score": 1.0,
+    "jaccard": 1.0
+   },
+   {
+    "building": "San Francisco de Asís Mission Church (Ranchos de Taos)",
+    "styles": [
+     "colonial",
+     "pueblo"
+    ],
+    "guessed": [
+     "hausa",
+     "colonial"
+    ],
+    "top5": [
+     [
+      "hausa",
+      0.3969
+     ],
+     [
+      "colonial",
+      0.1738
+     ],
+     [
+      "pueblo",
+      0.0923
+     ],
+     [
+      "art_deco",
+      0.0194
+     ],
+     [
+      "novelty",
+      0.0182
+     ]
+    ],
+    "rank_of_true": [
+     2,
+     3
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.13308008015155792,
+    "rank_score": 0.5555555555555555,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Hilton Moscow Leningradskaya (Hotel Leningradskaya)",
+    "styles": [
+     "stalinist",
+     "russian_revival"
+    ],
+    "guessed": [
+     "stalinist",
+     "beaux_arts"
+    ],
+    "top5": [
+     [
+      "stalinist",
+      0.7942
+     ],
+     [
+      "beaux_arts",
+      0.0128
+     ],
+     [
+      "international_style",
+      0.0096
+     ],
+     [
+      "art_deco",
+      0.0087
+     ],
+     [
+      "postmodern",
+      0.008
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     24
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.39911088347435,
+    "rank_score": 0.6944444444444445,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Lange Straße ensemble with high-rise (Rostock)",
+    "styles": [
+     "stalinist",
+     "gothic"
+    ],
+    "guessed": [
+     "art_nouveau",
+     "art_deco"
+    ],
+    "top5": [
+     [
+      "art_nouveau",
+      0.3253
+     ],
+     [
+      "art_deco",
+      0.1211
+     ],
+     [
+      "gothic",
+      0.0736
+     ],
+     [
+      "chicago_school",
+      0.0419
+     ],
+     [
+      "bauhaus",
+      0.0404
+     ]
+    ],
+    "rank_of_true": [
+     7,
+     3
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": false,
+    "share_found": 0.0,
+    "probability_on_true_styles": 0.047785598784685135,
+    "rank_score": 0.31746031746031744,
+    "jaccard": 0.0
+   },
+   {
+    "building": "Altmarkt ensemble, Dresden (west and east sides)",
+    "styles": [
+     "stalinist",
+     "baroque"
+    ],
+    "guessed": [
+     "art_nouveau",
+     "baroque"
+    ],
+    "top5": [
+     [
+      "art_nouveau",
+      0.4503
+     ],
+     [
+      "baroque",
+      0.0723
+     ],
+     [
+      "stalinist",
+      0.0433
+     ],
+     [
+      "art_deco",
+      0.0246
+     ],
+     [
+      "edwardian",
+      0.023
+     ]
+    ],
+    "rank_of_true": [
+     3,
+     2
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.057843971997499466,
+    "rank_score": 0.5555555555555555,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "National Library of Kosovo",
+    "styles": [
+     "brutalist",
+     "byzantine"
+    ],
+    "guessed": [
+     "brutalist",
+     "deconstructivism"
+    ],
+    "top5": [
+     [
+      "brutalist",
+      0.2063
+     ],
+     [
+      "deconstructivism",
+      0.1053
+     ],
+     [
+      "ottoman",
+      0.0798
+     ],
+     [
+      "art_deco",
+      0.0445
+     ],
+     [
+      "safavid",
+      0.0348
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     7
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.11869393289089203,
+    "rank_score": 0.7619047619047619,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Sultan Abdul Samad Building",
+    "styles": [
+     "moorish",
+     "mughal"
+    ],
+    "guessed": [
+     "edwardian",
+     "american_craftsman"
+    ],
+    "top5": [
+     [
+      "edwardian",
+      0.2752
+     ],
+     [
+      "american_craftsman",
+      0.0406
+     ],
+     [
+      "amazigh",
+      0.0357
+     ],
+     [
+      "romanesque",
+      0.033
+     ],
+     [
+      "mughal",
+      0.0311
+     ]
+    ],
+    "rank_of_true": [
+     10,
+     5
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": false,
+    "share_found": 0.0,
+    "probability_on_true_styles": 0.027355968952178955,
+    "rank_score": 0.20000000000000004,
+    "jaccard": 0.0
+   },
+   {
+    "building": "Kuala Lumpur railway station",
+    "styles": [
+     "moorish",
+     "mughal"
+    ],
+    "guessed": [
+     "swahili",
+     "edwardian"
+    ],
+    "top5": [
+     [
+      "swahili",
+      0.2178
+     ],
+     [
+      "edwardian",
+      0.0658
+     ],
+     [
+      "gothic",
+      0.0439
+     ],
+     [
+      "mughal",
+      0.037
+     ],
+     [
+      "jain",
+      0.0287
+     ]
+    ],
+    "rank_of_true": [
+     29,
+     4
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": false,
+    "share_found": 0.0,
+    "probability_on_true_styles": 0.02480580285191536,
+    "rank_score": 0.18965517241379312,
+    "jaccard": 0.0
+   },
+   {
+    "building": "Gedung Sate",
+    "styles": [
+     "colonial",
+     "balinese"
+    ],
+    "guessed": [
+     "swahili",
+     "american_craftsman"
+    ],
+    "top5": [
+     [
+      "swahili",
+      0.1114
+     ],
+     [
+      "american_craftsman",
+      0.0792
+     ],
+     [
+      "dravidian",
+      0.0599
+     ],
+     [
+      "palladian",
+      0.0464
+     ],
+     [
+      "balinese",
+      0.046
+     ]
+    ],
+    "rank_of_true": [
+     7,
+     5
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": false,
+    "share_found": 0.0,
+    "probability_on_true_styles": 0.04505867138504982,
+    "rank_score": 0.22857142857142856,
+    "jaccard": 0.0
+   },
+   {
+    "building": "Jam Gadang",
+    "styles": [
+     "colonial",
+     "minangkabau"
+    ],
+    "guessed": [
+     "buddhist",
+     "minangkabau"
+    ],
+    "top5": [
+     [
+      "buddhist",
+      0.2889
+     ],
+     [
+      "minangkabau",
+      0.2726
+     ],
+     [
+      "gothic",
+      0.0388
+     ],
+     [
+      "swahili",
+      0.0183
+     ],
+     [
+      "chicago_school",
+      0.0175
+     ]
+    ],
+    "rank_of_true": [
+     17,
+     2
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.14177654683589935,
+    "rank_score": 0.37254901960784315,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Puri Agung Karangasem",
+    "styles": [
+     "balinese",
+     "colonial"
+    ],
+    "guessed": [
+     "balinese",
+     "dravidian"
+    ],
+    "top5": [
+     [
+      "balinese",
+      0.6313
+     ],
+     [
+      "dravidian",
+      0.0965
+     ],
+     [
+      "jain",
+      0.0151
+     ],
+     [
+      "khmer",
+      0.0132
+     ],
+     [
+      "ottoman",
+      0.013
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     7
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.32035526633262634,
+    "rank_score": 0.7619047619047619,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Bayon",
+    "styles": [
+     "khmer",
+     "buddhist"
+    ],
+    "guessed": [
+     "khmer",
+     "dravidian"
+    ],
+    "top5": [
+     [
+      "khmer",
+      0.8523
+     ],
+     [
+      "dravidian",
+      0.0118
+     ],
+     [
+      "balinese",
+      0.0051
+     ],
+     [
+      "romanesque",
+      0.0049
+     ],
+     [
+      "safavid",
+      0.0047
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     44
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.42703986167907715,
+    "rank_score": 0.6818181818181818,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Wat Chaiwatthanaram",
+    "styles": [
+     "khmer",
+     "buddhist"
+    ],
+    "guessed": [
+     "buddhist",
+     "khmer"
+    ],
+    "top5": [
+     [
+      "buddhist",
+      0.8665
+     ],
+     [
+      "khmer",
+      0.0049
+     ],
+     [
+      "gothic",
+      0.0048
+     ],
+     [
+      "colonial",
+      0.0047
+     ],
+     [
+      "art_nouveau",
+      0.0043
+     ]
+    ],
+    "rank_of_true": [
+     2,
+     1
+    ],
+    "all_styles_trained": true,
+    "all_found": true,
+    "any_found": true,
+    "share_found": 1.0,
+    "probability_on_true_styles": 0.4357152283191681,
+    "rank_score": 1.0,
+    "jaccard": 1.0
+   },
+   {
+    "building": "Castle Howard",
+    "styles": [
+     "baroque",
+     "palladian"
+    ],
+    "guessed": [
+     "georgian",
+     "baroque"
+    ],
+    "top5": [
+     [
+      "georgian",
+      0.7989
+     ],
+     [
+      "baroque",
+      0.0517
+     ],
+     [
+      "edwardian",
+      0.0097
+     ],
+     [
+      "mughal",
+      0.0077
+     ],
+     [
+      "american_craftsman",
+      0.0057
+     ]
+    ],
+    "rank_of_true": [
+     2,
+     17
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.027732139453291893,
+    "rank_score": 0.37254901960784315,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Castle Ward",
+    "styles": [
+     "palladian",
+     "gothic"
+    ],
+    "guessed": [
+     "georgian",
+     "palladian"
+    ],
+    "top5": [
+     [
+      "georgian",
+      0.8568
+     ],
+     [
+      "palladian",
+      0.0138
+     ],
+     [
+      "tudor_revival",
+      0.0076
+     ],
+     [
+      "bauhaus",
+      0.0057
+     ],
+     [
+      "brutalist",
+      0.0056
+     ]
+    ],
+    "rank_of_true": [
+     2,
+     15
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.008658629842102528,
+    "rank_score": 0.37777777777777777,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "St Vincent Street Church, Glasgow",
+    "styles": [
+     "greek_revival",
+     "ancient_egyptian"
+    ],
+    "guessed": [
+     "greek_revival",
+     "edwardian"
+    ],
+    "top5": [
+     [
+      "greek_revival",
+      0.2142
+     ],
+     [
+      "edwardian",
+      0.0563
+     ],
+     [
+      "georgian",
+      0.048
+     ],
+     [
+      "baroque",
+      0.0437
+     ],
+     [
+      "stalinist",
+      0.0346
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     7
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.1209411546587944,
+    "rank_score": 0.7619047619047619,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Grafton Congregational Church",
+    "styles": [
+     "greek_revival",
+     "gothic"
+    ],
+    "guessed": [
+     "greek_revival",
+     "gothic"
+    ],
+    "top5": [
+     [
+      "greek_revival",
+      0.41
+     ],
+     [
+      "gothic",
+      0.0519
+     ],
+     [
+      "palladian",
+      0.0394
+     ],
+     [
+      "queen_anne",
+      0.0363
+     ],
+     [
+      "georgian",
+      0.0271
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     2
+    ],
+    "all_styles_trained": true,
+    "all_found": true,
+    "any_found": true,
+    "share_found": 1.0,
+    "probability_on_true_styles": 0.23094742000102997,
+    "rank_score": 1.0,
+    "jaccard": 1.0
+   },
+   {
+    "building": "Ipoh Railway Station",
+    "styles": [
+     "edwardian",
+     "moorish"
+    ],
+    "guessed": [
+     "edwardian",
+     "colonial"
+    ],
+    "top5": [
+     [
+      "edwardian",
+      0.4791
+     ],
+     [
+      "colonial",
+      0.0786
+     ],
+     [
+      "buddhist",
+      0.035
+     ],
+     [
+      "palladian",
+      0.0281
+     ],
+     [
+      "swahili",
+      0.0197
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     31
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.24282610416412354,
+    "rank_score": 0.6881720430107526,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "McGraw-Hill Building",
+    "styles": [
+     "international_style",
+     "art_deco"
+    ],
+    "guessed": [
+     "international_style",
+     "chicago_school"
+    ],
+    "top5": [
+     [
+      "international_style",
+      0.5388
+     ],
+     [
+      "chicago_school",
+      0.1494
+     ],
+     [
+      "postmodern",
+      0.1235
+     ],
+     [
+      "dravidian",
+      0.0091
+     ],
+     [
+      "joseon",
+      0.009
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     16
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.27182018756866455,
+    "rank_score": 0.7083333333333334,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Lou Henry Hoover House",
+    "styles": [
+     "international_style",
+     "pueblo"
+    ],
+    "guessed": [
+     "brutalist",
+     "art_deco"
+    ],
+    "top5": [
+     [
+      "brutalist",
+      0.1445
+     ],
+     [
+      "art_deco",
+      0.1409
+     ],
+     [
+      "amazigh",
+      0.0521
+     ],
+     [
+      "bauhaus",
+      0.0475
+     ],
+     [
+      "international_style",
+      0.0349
+     ]
+    ],
+    "rank_of_true": [
+     5,
+     7
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": false,
+    "share_found": 0.0,
+    "probability_on_true_styles": 0.0325855053961277,
+    "rank_score": 0.22857142857142856,
+    "jaccard": 0.0
+   },
+   {
+    "building": "Jewish Museum Berlin",
+    "styles": [
+     "baroque",
+     "deconstructivism"
+    ],
+    "guessed": [
+     "deconstructivism",
+     "baroque"
+    ],
+    "top5": [
+     [
+      "deconstructivism",
+      0.9001
+     ],
+     [
+      "baroque",
+      0.0041
+     ],
+     [
+      "ottoman",
+      0.004
+     ],
+     [
+      "art_nouveau",
+      0.004
+     ],
+     [
+      "romanesque",
+      0.0038
+     ]
+    ],
+    "rank_of_true": [
+     2,
+     1
+    ],
+    "all_styles_trained": true,
+    "all_found": true,
+    "any_found": true,
+    "share_found": 1.0,
+    "probability_on_true_styles": 0.4521295726299286,
+    "rank_score": 1.0,
+    "jaccard": 1.0
+   },
+   {
+    "building": "Binoculars Building",
+    "styles": [
+     "novelty",
+     "postmodern"
+    ],
+    "guessed": [
+     "deconstructivism",
+     "novelty"
+    ],
+    "top5": [
+     [
+      "deconstructivism",
+      0.1516
+     ],
+     [
+      "novelty",
+      0.111
+     ],
+     [
+      "brutalist",
+      0.1064
+     ],
+     [
+      "joseon",
+      0.0461
+     ],
+     [
+      "moorish",
+      0.0344
+     ]
+    ],
+    "rank_of_true": [
+     2,
+     8
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.0695723295211792,
+    "rank_score": 0.4166666666666667,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Crossroads of the World",
+    "styles": [
+     "novelty",
+     "colonial"
+    ],
+    "guessed": [
+     "novelty",
+     "art_deco"
+    ],
+    "top5": [
+     [
+      "novelty",
+      0.4899
+     ],
+     [
+      "art_deco",
+      0.1858
+     ],
+     [
+      "brutalist",
+      0.0263
+     ],
+     [
+      "postmodern",
+      0.0199
+     ],
+     [
+      "international_style",
+      0.0141
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     13
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.24956892430782318,
+    "rank_score": 0.717948717948718,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Mount Morris Bank Building",
+    "styles": [
+     "queen_anne",
+     "romanesque"
+    ],
+    "guessed": [
+     "chicago_school",
+     "queen_anne"
+    ],
+    "top5": [
+     [
+      "chicago_school",
+      0.4397
+     ],
+     [
+      "queen_anne",
+      0.1475
+     ],
+     [
+      "beaux_arts",
+      0.0339
+     ],
+     [
+      "art_nouveau",
+      0.0254
+     ],
+     [
+      "greek_revival",
+      0.0167
+     ]
+    ],
+    "rank_of_true": [
+     2,
+     16
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.07900853455066681,
+    "rank_score": 0.375,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Luray Norfolk and Western Passenger Station",
+    "styles": [
+     "tudor_revival",
+     "queen_anne"
+    ],
+    "guessed": [
+     "tudor_revival",
+     "american_craftsman"
+    ],
+    "top5": [
+     [
+      "tudor_revival",
+      0.4875
+     ],
+     [
+      "american_craftsman",
+      0.2683
+     ],
+     [
+      "colonial",
+      0.0223
+     ],
+     [
+      "novelty",
+      0.0155
+     ],
+     [
+      "deconstructivism",
+      0.0144
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     6
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.24903380870819092,
+    "rank_score": 0.7777777777777778,
+    "jaccard": 0.3333333333333333
+   },
+   {
+    "building": "Lovel D. Millikan House",
+    "styles": [
+     "american_foursquare",
+     "american_craftsman"
+    ],
+    "guessed": [
+     "american_foursquare",
+     "american_craftsman"
+    ],
+    "top5": [
+     [
+      "american_foursquare",
+      0.5331
+     ],
+     [
+      "american_craftsman",
+      0.1521
+     ],
+     [
+      "byzantine",
+      0.0173
+     ],
+     [
+      "tudor_revival",
+      0.0165
+     ],
+     [
+      "achaemenid",
+      0.0125
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     2
+    ],
+    "all_styles_trained": true,
+    "all_found": true,
+    "any_found": true,
+    "share_found": 1.0,
+    "probability_on_true_styles": 0.34260520339012146,
+    "rank_score": 1.0,
+    "jaccard": 1.0
+   },
+   {
+    "building": "Tillman Shaw House",
+    "styles": [
+     "american_foursquare",
+     "colonial"
+    ],
+    "guessed": [
+     "american_foursquare",
+     "queen_anne"
+    ],
+    "top5": [
+     [
+      "american_foursquare",
+      0.4898
+     ],
+     [
+      "queen_anne",
+      0.2089
+     ],
+     [
+      "american_craftsman",
+      0.0855
+     ],
+     [
+      "tudor_revival",
+      0.0125
+     ],
+     [
+      "balinese",
+      0.0118
+     ]
+    ],
+    "rank_of_true": [
+     1,
+     44
+    ],
+    "all_styles_trained": true,
+    "all_found": false,
+    "any_found": true,
+    "share_found": 0.5,
+    "probability_on_true_styles": 0.24614094197750092,
+    "rank_score": 0.6818181818181818,
+    "jaccard": 0.3333333333333333
+   }
+  ]
+ }
+}

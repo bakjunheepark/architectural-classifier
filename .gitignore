@@ -1,0 +1,24 @@
+# Images and model weights never go in git. The manifest in metadata/ is the record of the data.
+/data/
+/outputs/
+*.pth
+*.pt
+*.onnx
+*.npy
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.env
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+
+# Local interpreter pin (machine-specific)
+.python-version

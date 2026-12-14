@@ -1,0 +1,6 @@
+run,recipe,family,status,parameters_millions,image_size,cohort,seed,data,train_images,minutes,split,images,top1,top1_low,top1_high,top3,mean_recall_over_styles,mean_f1_over_styles,top1_per_building,top1_canon25,top1_added20,calibration_error,hybrid_buildings,hybrid_all_found,hybrid_any_found,hybrid_jaccard
+dinov2_vitl_finetune.seed14,dinov2_vitl_finetune,dinov2,measured,304.1,448,,14,8bcd626d841c,6215,28.8,test,1755,0.8707,0.8368,0.9012,0.9618,0.8014,0.8026,0.8749,0.8557,0.8862,0.1042,79,0.1899,0.8481,0.4076
+dinov2_vitl_finetune,dinov2_vitl_finetune,dinov2,measured,304.1,448,,13,8bcd626d841c,6215,28.1,test,1755,0.8661,0.8316,0.8989,0.959,0.8005,0.8052,0.8779,0.8479,0.885,0.1053,79,0.2152,0.8228,0.416
+dinov2_vitl_finetune.canon25,dinov2_vitl_finetune,dinov2,measured,304.0,448,canon25,13,8bcd626d841c,3031,13.8,test,894,0.8512,0.8031,0.895,0.9676,0.7948,0.7994,0.8601,0.8512,,0.1045,29,0.2069,1.0,0.4667
+efficientnetv2_l_gradual,efficientnetv2_l_gradual,efficientnet,measured,117.3,299,,13,8bcd626d841c,6215,6.1,test,1755,0.7419,0.6928,0.7844,0.8821,0.672,0.6739,0.7454,0.7483,0.7352,0.0869,79,0.1392,0.7342,0.3376
+resnet50_two_stage,resnet50_two_stage,resnet,measured,23.6,299,,13,8bcd626d841c,6215,9.5,test,1755,0.6991,0.6504,0.7431,0.8598,0.6313,0.6234,0.7167,0.7081,0.6899,0.0822,79,0.0633,0.6203,0.2473

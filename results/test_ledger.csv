@@ -1,0 +1,7 @@
+when,run,data,note
+2026-12-08 04:55 UTC,linear_probe,d3f36739cd9a,"An early linear probe on an earlier version of the split. Its code is not in this repository and its number is reported nowhere."
+2026-12-13 00:24 UTC,resnet50_two_stage,8bcd626d841c,
+2026-12-13 00:26 UTC,efficientnetv2_l_gradual,8bcd626d841c,
+2026-12-13 00:26 UTC,dinov2_vitl_finetune,8bcd626d841c,
+2026-12-13 06:09 UTC,dinov2_vitl_finetune.seed14,8bcd626d841c,
+2026-12-13 06:10 UTC,dinov2_vitl_finetune.canon25,8bcd626d841c,

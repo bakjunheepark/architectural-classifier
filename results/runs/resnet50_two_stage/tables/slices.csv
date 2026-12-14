@@ -1,0 +1,9 @@
+slice,images,top1,low,high
+All photos,1755,0.6991,0.6504,0.7431
+Cohort: added20,861,0.6899,0.6122,0.7598
+Cohort: canon25,894,0.7081,0.6555,0.7602
+Label evidence: sourced,499,0.7074,0.558,0.8313
+Label evidence: wikidata,257,0.7082,0.6321,0.7935
+Label evidence: folder only,999,0.6927,0.6556,0.7273
+Colour photos,1663,0.7005,0.6503,0.7467
+Black-and-white photos,92,0.6739,0.5625,0.7767

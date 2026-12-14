@@ -1,0 +1,15 @@
+style_a,relation,style_b,source
+american_foursquare,follows,american_craftsman,xu2014
+art_deco,follows,ancient_egyptian,xu2014
+baroque,follows,romanesque,xu2014
+beaux_arts,follows,baroque,xu2014
+beaux_arts,follows,greek_revival,xu2014
+georgian,part_of,colonial,xu2014
+colonial,follows,baroque,xu2014
+deconstructivism,follows,postmodern,xu2014
+georgian,follows,gothic,xu2014
+georgian,follows,palladian,xu2014
+georgian,follows,greek_revival,xu2014
+gothic,follows,romanesque,xu2014
+romanesque,follows,byzantine,xu2014
+russian_revival,revives,byzantine,xu2014
