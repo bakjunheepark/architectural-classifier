@@ -4,6 +4,10 @@ Image classifiers for 45 architectural styles, trained on 8,839 openly licensed 
 three ways: on photos of buildings never seen in training, on where the errors go, and on 79
 buildings that sources describe as mixing two or three styles.
 
+**Site:** <https://bakjunheepark.github.io/architectural-classifier/>, served from this repository's
+`gh-pages` branch. It reads a photo in the browser with a compact model, not one of the models below,
+and presents the project in three pages: Process, Outcomes and Conclusions.
+
 ## Results
 
 | Model | Test top-1 (95% interval) | Top-3 | Recall over styles | Mixed-style: every style / at least one |
